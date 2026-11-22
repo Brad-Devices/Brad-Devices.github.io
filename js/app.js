@@ -80,7 +80,7 @@ function bradAsciiBanner(pre, name) {
       if (!links.contains(e.target) && !toggle.contains(e.target)) setMenu(false, false);
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 1000 && toggle.getAttribute("aria-expanded") === "true") {
+      if (window.innerWidth > 1024 && toggle.getAttribute("aria-expanded") === "true") {
         setMenu(false, false);
       }
     });

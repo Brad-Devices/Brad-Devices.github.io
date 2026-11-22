@@ -164,7 +164,7 @@ with `.16em` tracking. Prose is never mono. Receipts are never sans.
 | `--text-xs` | 12px | kickers, mono meta, table headers |
 | `--text-sm` | 13px | card meta, timeline rows, captions |
 | `--text-md` | 15px | buttons, nav, UI copy, card body |
-| `--text-base` | 1.06rem (17px) | ledes, long-form body, card titles |
+| `--text-base` | 1rem (16px) | ledes, long-form body, card titles |
 | `--text-lead` | `clamp(1.05rem, 2vw, 1.35rem)` | hero and page subheads |
 | `--text-lg` | 1.25rem (20px) | card, pillar and post titles |
 | `--text-xl` | 1.5rem (24px) | split-section heads, the founder name |
@@ -172,7 +172,7 @@ with `.16em` tracking. Prose is never mono. Receipts are never sans.
 | `--text-figure` | `clamp(1.5rem, 3vw, 2rem)` | hero figures |
 | `--text-2xl` | `clamp(1.8rem, 4vw, 2.7rem)` | section `h2`, stat walls |
 | `--text-3xl` | `clamp(2.2rem, 5.5vw, 3.6rem)` | page `h1` |
-| `--text-hero` | `clamp(2.6rem, 7.2vw, 5.2rem)` | the home `h1` |
+| `--text-hero` | `clamp(2.6rem, 7.2vw, 4.5rem)` | the home `h1` |
 | `--text-rel-sm` | `.9em` | a step down inside a component |
 | `--text-rel-xs` | `.8em` | micro marks: the outbound arrow, a suffix |
 
@@ -216,7 +216,7 @@ ambition.
 | container | 1160px | `.container` max width |
 | radii | 6px / 8px / 10px | inner / control / panel |
 
-Breakpoints are **560 / 720 / 1000** and nothing else. A fourth breakpoint is a
+Breakpoints are **640 / 768 / 1024** and nothing else. A fourth breakpoint is a
 symptom: the component is trying to do two jobs.
 
 Grid: 12 columns conceptually, expressed as `.grid-2 / .grid-3 / .grid-4` — one
@@ -346,8 +346,8 @@ was a directory of 163 exits. They render here now, from the markdown in
 
 | Rule | Value |
 |---|---|
-| Measure | 680px container, ~72 characters at `--text-base` |
-| Body | `--text-base` / 1.75 line height — the step §3 builds for it |
+| Measure | 640px container, ~68 characters at `--text-base` |
+| Body | `--text-base` / 1.7 line height — the step §3 builds for it |
 | Section heads | `--text-xl`, `--space-12` above, `--space-3` below |
 | Pull quotes | `--text-lg`, gold left rule, never centred |
 | Links | underlined, offset 3px, gold on hover; never distinguished by colour alone |
