@@ -376,6 +376,18 @@ Attribution was honest; entity ownership was not. The Architect made the call on
 20 November 2026 after seeing the result page. If the evidence changes back, it
 is one line in one generator.
 
+**Search labels and card names are generated.** Every `<title>` is unique and
+at most 65 characters; a longer essay title is shortened for the search result
+while the full title stays in the `h1` and `og:title`. Two posts that share a
+Medium title gain their publication date in the label. A journal card's image
+link carries an `aria-label` because the image itself is decorative, and a post
+with no cover omits the `<img>` entirely — an empty `src` resolves to the page
+URL and renders as a broken image pointing at `/journal`. Cover art is copied
+into `site/assets/covers/` and mapped from `site/assets/cover_map.json`; a CDN
+outage must not blank 23 cards. The five paths browsers probe at the root
+(`favicon.ico`, `favicon.svg`, `icon.svg`, `apple-touch-icon.png`,
+`site.webmanifest`) are generated from the existing brand pack, not new art.
+
 **Platform furniture is stripped, prose is not.** The 2025 files are flattened
 `r.jina.ai` captures, so they arrive with "Press enter or click to view image in
 full size", a byline avatar, "2 min read", the sign-up prompt and bare `--`

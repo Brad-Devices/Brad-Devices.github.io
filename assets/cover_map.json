@@ -1,0 +1,23 @@
+{
+  "note": "Cover art copied from the Medium posts on first build. The journal manifest still records the original URL; the pages use these local paths so a CDN outage cannot blank the cards.",
+  "covers": {
+    "https://miro.medium.com/v2/resize:fit:672/1*CDBX7vsxH36ghDXC2YG77w.jpeg": "/assets/covers/1_CDBX7vsxH36ghDXC2YG77w-73c1ed05.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*2rNZkzY2r-HM1vFajT-ArQ.jpeg": "/assets/covers/1_2rNZkzY2r-HM1vFajT-ArQ-b1504b7b.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*3ibYCW_iiF2gRLFWnW4BRg.jpeg": "/assets/covers/1_3ibYCW_iiF2gRLFWnW4BRg-4fc0c5e9.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*Fn87-BnOgIUaxjAmNkv3UQ.jpeg": "/assets/covers/1_Fn87-BnOgIUaxjAmNkv3UQ-645036cf.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*Jci8M5K75vO00rpgmr2jAw.jpeg": "/assets/covers/1_Jci8M5K75vO00rpgmr2jAw-4c1e21bf.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*L3haYvHmt1CfE__NBOGHEg.png": "/assets/covers/1_L3haYvHmt1CfE__NBOGHEg-56d30a46.png",
+    "https://miro.medium.com/v2/resize:fit:700/1*Mh2t5-M82Z53pDImJKVzgQ.png": "/assets/covers/1_Mh2t5-M82Z53pDImJKVzgQ-255564a9.png",
+    "https://miro.medium.com/v2/resize:fit:700/1*QBZgZcWhreyFGwm8HAjw5w.png": "/assets/covers/1_QBZgZcWhreyFGwm8HAjw5w-c8997a5e.png",
+    "https://miro.medium.com/v2/resize:fit:700/1*QcGyEF9F1Ir4aVPzD3KFNA.jpeg": "/assets/covers/1_QcGyEF9F1Ir4aVPzD3KFNA-6a803633.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*Rew2CzVUFGxW19lDBrHUeQ.jpeg": "/assets/covers/1_Rew2CzVUFGxW19lDBrHUeQ-c0fb6f60.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*TBKlaS2CAG8DtODzNQfAUQ.jpeg": "/assets/covers/1_TBKlaS2CAG8DtODzNQfAUQ-1d1511e9.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*TbS3nNO5b7bzeN2vTvoyNw.jpeg": "/assets/covers/1_TbS3nNO5b7bzeN2vTvoyNw-b79b3ef3.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*gULRw7mUx4ioPXFlFHqlMQ.jpeg": "/assets/covers/1_gULRw7mUx4ioPXFlFHqlMQ-a571e66c.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*jVf4Bif_ewBtvi3-hCg4wA.jpeg": "/assets/covers/1_jVf4Bif_ewBtvi3-hCg4wA-23e7226c.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*kPPRYvBcNZRlBCHDaoXGHQ.jpeg": "/assets/covers/1_kPPRYvBcNZRlBCHDaoXGHQ-8c7f59bc.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*lrrUtvPcu7QBswKlbrK1JQ.jpeg": "/assets/covers/1_lrrUtvPcu7QBswKlbrK1JQ-aa9ed41d.jpeg",
+    "https://miro.medium.com/v2/resize:fit:700/1*n4QeneRpfOyhjQ_YBQkTog.png": "/assets/covers/1_n4QeneRpfOyhjQ_YBQkTog-234fdf30.png",
+    "https://miro.medium.com/v2/resize:fit:700/1*rEJZHwIPZ4yosCXPke_PWQ.jpeg": "/assets/covers/1_rEJZHwIPZ4yosCXPke_PWQ-0fe7ea57.jpeg"
+  }
+}

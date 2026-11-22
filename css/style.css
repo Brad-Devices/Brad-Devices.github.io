@@ -959,6 +959,20 @@ a.plain[href^="http"]:not([href*="brad-devices.vercel.app"])::after {
   aspect-ratio: 700 / 394;
   object-fit: cover;
 }
+/* One archived post has no cover on Medium. An empty img src resolves to the
+   page itself and shows a broken image, so the generator omits the element.
+   This keeps the card's geometry without inventing artwork. */
+.jcard-nocover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 700 / 394;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--orbit-faint);
+}
 
 .jcard-body {
   padding: 18px 20px 20px;
