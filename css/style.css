@@ -148,7 +148,7 @@ h4 { font-size: var(--text-md); font-weight: 700; line-height: 1.35; }
   position: absolute; left: 12px; top: -60px; z-index: 300;
   padding: var(--space-3) 18px; min-height: 44px;
   background: var(--brad-gold); color: var(--orbit-black) !important;
-  font-weight: 700; font-size: var(--text-md); border-radius: 0 0 8px 8px;
+  font-weight: 700; font-size: var(--text-sm); white-space: nowrap; border-radius: 0 0 8px 8px;
   transition: top .15s ease;
 }
 .skip:focus, .skip:focus-visible { top: 0; }
@@ -160,15 +160,15 @@ h4 { font-size: var(--text-md); font-weight: 700; line-height: 1.35; }
   border-bottom: 1px solid var(--orbit-border);
   z-index: 200;
 }
-.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 66px; }
-.nav-brand { display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: .05em; color: var(--orbit-text) !important; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); height: 66px; }
+.nav-brand { flex: 0 0 auto; display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: .05em; color: var(--orbit-text) !important; }
 .nav-brand > img { height: 30px; width: 30px; }
 .nav-wordmark { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1; }
 .nav-brand .wm { height: 20px; width: 142px; display: block; content: url("../assets/brad-devices-wordmark/svg/brad-devices-wordmark-white.svg"); }
 .nav-brand .brand-by { margin-top: 3px; font-size: var(--text-2xs); font-weight: 600; letter-spacing: .12em; color: var(--orbit-text); opacity: .55; display: flex; align-items: baseline; gap: var(--space-1); white-space: nowrap; }
 .nav-brand .brand-by .bv { height: 10px; width: auto; flex-shrink: 0; display: inline-block; vertical-align: baseline; }
-.nav-links { display: flex; gap: 26px; align-items: center; }
-.nav-links a { color: var(--orbit-muted); font-size: var(--text-md); font-weight: 500; }
+.nav-links { display: flex; gap: 18px; align-items: center; min-width: 0; }
+.nav-links a { color: var(--orbit-muted); font-size: var(--text-sm); font-weight: 500; white-space: nowrap; }
 .nav-links a:hover { color: var(--orbit-text); }
 .nav-links a.active { color: var(--brad-gold); }
 .nav-cta {
@@ -472,11 +472,19 @@ blockquote.brad-quote cite { display: block; margin-top: 18px; font-style: norma
 .footer .mono { font-size: var(--text-xs); }
 .footer-bottom { border-top: 1px solid var(--orbit-border); padding-top: var(--space-6); display: flex; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
 
-/* ---------- Reveal on scroll ---------- */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: none; }
+/* ---------- Reveal on scroll ----------
+   CONTENT IS VISIBLE BY DEFAULT. A full-page capture that never scrolls, a
+   failed GSAP bundle, scroll restoration or a browser quirk must never turn a
+   page into a set of empty sections. Only when app.js has registered the
+   triggers does it add .js-motion, and only then may a .reveal start hidden. */
+.reveal { opacity: 1; transform: none; }
+html.js-motion .reveal {
+  opacity: 0; transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+html.js-motion .reveal.visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  html.js-motion .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
 

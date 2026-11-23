@@ -131,6 +131,9 @@ function bradAsciiBanner(pre, name) {
 
   if (window.gsap && window.ScrollTrigger) {
   gsap.registerPlugin(ScrollTrigger);
+  // Only now that the triggers exist may content start hidden. Without this
+  // gate a failed bundle or a full-page capture leaves empty sections.
+  if (!reduce) document.documentElement.classList.add("js-motion");
   if (!reduce && window.Lenis && window.matchMedia("(pointer: fine)").matches) {
     var lenis = new Lenis({ syncTouch: false, anchors: true });
     lenis.on("scroll", ScrollTrigger.update);
@@ -143,21 +146,18 @@ function bradAsciiBanner(pre, name) {
   var show = function (el) { el.classList.add("visible"); };
 
   if (revealEls.length && !reduce) {
+    // No staggered delays: DESIGN.md §7 says a reveal never stacks. One
+    // trigger, 0.6s, 24px -- the motion is an entrance, not a narrative.
     revealEls.forEach(function (el) {
-      var grid = el.closest(".grid, .stat-wall, .timeline, .footer-grid");
-      var idx = grid ? Array.prototype.indexOf.call(grid.children, el) : -1;
-      var delay = idx < 0 ? 0 : Math.min(idx, 8) * 0.08;
-      gsap.set(el, { opacity: 0, y: 26 });
+      gsap.set(el, { opacity: 0, y: 24 });
       ScrollTrigger.create({
         trigger: el, start: "top 92%", once: true,
         onEnter: function () {
-          gsap.to(el, { opacity: 1, y: 0, duration: 0.75, delay: delay, ease: [0.22, 1, 0.36, 1],
+          gsap.to(el, { opacity: 1, y: 0, duration: 0.6, ease: [0.22, 1, 0.36, 1],
                         onComplete: function () { show(el); } });
         }
       });
     });
-  } else if (revealEls.length) {
-    revealEls.forEach(show);
   }
 
   /* ---- Scroll progress rail ---- */
@@ -179,10 +179,8 @@ function bradAsciiBanner(pre, name) {
   /* ---- The workbench pilot: the /now/ board staggers in ---- */
   var nowBoard = document.querySelector(".now-card");
   if (nowBoard && !reduce) {
-    gsap.from(".now-card", { opacity: 0, y: 30, duration: 0.7, ease: "power3.out", stagger: 0.08,
+    gsap.from(".now-card", { opacity: 0, y: 24, duration: 0.6, ease: "power3.out",
       scrollTrigger: { trigger: nowBoard.closest(".grid"), start: "top 88%", once: true } });
-  } else {
-    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("visible"); });
   }
   }
 

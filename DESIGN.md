@@ -306,8 +306,14 @@ a hash — integrity and performance are brand properties.
 
 Contract:
 
-- Motion may reveal, never obscure: content is in the DOM and readable before
-  the script runs.
+- Motion may reveal, never obscure: content is in the DOM **and visible** before
+  the script runs. `.reveal` has `opacity: 1` in CSS; `app.js` adds `js-motion`
+  to `<html>` only after GSAP and ScrollTrigger have registered, and only then
+  may a section start hidden. A full-page capture that never scrolls, a failed
+  bundle or scroll restoration must never leave empty sections. The 22 Nov
+  desktop captures showed 900px voids where the terminal and the spec cards
+  belong; that was a capture artifact from not scrolling, but the fragility was
+  real and is now removed.
 - Reveal is ≤ 0.6s, translate ≤ 24px, and never stacks (three elements entering
   in sequence is a queue, not a flourish).
 - `prefers-reduced-motion: reduce` removes reveal and parallax entirely; the
@@ -437,7 +443,8 @@ strip target survives, the generator warns rather than shipping it.
 | Every door's links resolve | `tools/check_site_links.py` |
 | One ASCII mark, every consumer | `tools/check_ascii.py` |
 | One shell: skip link, `<main>`, one `h1`, no skipped heading levels | `tools/pageshell.py` |
-| Menu state, one theme key, aria on both toggles, focus exits | `tools/check_interactions.py` |
+| Menu state, one theme key, aria on both toggles, focus exits, ≤8 nav links | `tools/check_interactions.py` |
+| Content visible before motion runs | `tools/check_site_css.py` (`.reveal` default) |
 | Every essay renders, none has drifted, no orphan page | `tools/gen_essays.py --check` |
 | Type resolves from the ladder | `tools/check_site_css.py` |
 | The doc index is current | `tools/gen_doc_index.py --check` |
