@@ -1526,3 +1526,47 @@ html.has-lenis { scroll-behavior: auto !important; }
   .essay-nav-empty { display: none; }
   .essay-toc { padding: var(--space-4); }
 }
+
+/* ---------- Archive posts: a companion column, not a wider measure ----------
+   The 21 verbatim 2025 posts are long-form. Their reading column stays at the
+   640px measure; the metadata, notice, cover and contents move into a sticky
+   left gutter that was empty before. DOM order keeps the cover and contents
+   above the article on a phone, where the two columns become one. */
+.essay-wrap-archive { max-width: var(--maxw); }
+.essay-layout {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 640px);
+  column-gap: 56px;
+  justify-content: center;
+  align-items: start;
+}
+.essay-layout > .essay-head { grid-column: 2; grid-row: 1; }
+.essay-layout > .essay-aside { grid-column: 1; grid-row: 1 / span 3; }
+.essay-layout > .prose { grid-column: 2; grid-row: 2; }
+.essay-layout > .essay-foot { grid-column: 2; grid-row: 3; }
+
+.essay-aside {
+  position: sticky; top: 88px;
+  padding: var(--space-4);
+  border: 1px solid var(--orbit-border);
+  border-radius: var(--radius);
+  background: var(--orbit-black-2);
+}
+.essay-aside .essay-meta { display: grid; gap: 4px; line-height: 1.5; }
+.essay-aside .essay-flag { margin-top: var(--space-3); font-size: var(--text-xs); }
+.essay-aside .essay-cover { margin-top: var(--space-4); }
+.essay-aside .essay-toc {
+  margin: var(--space-4) 0 0; padding: 0;
+  border: 0; background: none;
+}
+.essay-aside .essay-toc-h { margin-bottom: var(--space-2); }
+.essay-aside .essay-toc a { padding: 4px 0; font-size: var(--text-xs); }
+
+@media (max-width: 1024px) {
+  .essay-layout { grid-template-columns: 1fr; }
+  .essay-layout > .essay-head, .essay-layout > .essay-aside,
+  .essay-layout > .prose, .essay-layout > .essay-foot {
+    grid-column: 1; grid-row: auto;
+  }
+  .essay-aside { position: static; }
+}

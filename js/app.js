@@ -243,6 +243,7 @@ function bradAsciiBanner(pre, name) {
       var node = document.createElement("div");
       node.style.whiteSpace = "pre-wrap";
       pre.appendChild(node);
+      if (reduce) { node.textContent = text; onDone(); return; }
       (function tick() {
         if (j <= text.length) {
           node.textContent = text.slice(0, j);
@@ -346,6 +347,14 @@ function bradAsciiBanner(pre, name) {
       node.style.whiteSpace = "pre-wrap";
       if (color) node.style.color = color;
       pre.appendChild(node);
+      // Reduced motion also means a deterministic page: no per-character
+      // timers, so the terminal has its final height on first paint. This
+      // removes the layout growth a full-page capture was seeing.
+      if (reduce) {
+        node.textContent = text;
+        if (done) done();
+        return node;
+      }
       var j = 0;
       (function tick() {
         if (j <= text.length) { node.textContent = text.slice(0, j); j++; setTimeout(tick, speed); }

@@ -47,7 +47,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1104,
+   "lines": 1131,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -137,7 +137,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 27,
+   "lines": 31,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -747,7 +747,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 311,
+   "lines": 312,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -767,7 +767,7 @@
    "state": "SHIPPED",
    "state_class": "live",
    "declared": "`SHIPPED` (reference model) / `DESIGNED` (protocol on a real",
-   "lines": 434,
+   "lines": 433,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -1157,7 +1157,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 303,
+   "lines": 324,
    "group": "Company — structure, equity, IP, policies",
    "group_key": "COMPANY/"
   },
