@@ -249,7 +249,7 @@ h4 { font-size: var(--text-md); font-weight: 700; line-height: 1.35; }
 .hero-stats { margin-top: 54px; display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-3) 34px; }
 .hero-stat { text-align: left; }
 .hero-stat .n { font-family: var(--font-mono); font-weight: 800; font-size: var(--text-figure); color: var(--brad-gold); }
-.hero-stat .l { font-size: var(--text-sm); color: var(--orbit-faint); letter-spacing: .04em; }
+.hero-stat .l { font-size: var(--text-sm); color: var(--orbit-muted); letter-spacing: .04em; }
 
 /* ---------- Section header (inner pages) ---------- */
 .page-hero { padding: 170px 0 70px; }
@@ -1262,8 +1262,10 @@ a.plain[href^="http"]:not([href*="brad-devices.vercel.app"])::after {
 
 .jtl-track {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 14px;
+  /* Six cards across 1160px gave ~180px each and 12px text. Three across
+     gives ~370px and a readable line; the strip becomes two rows. */
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1274,8 +1276,8 @@ a.plain[href^="http"]:not([href*="brad-devices.vercel.app"])::after {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: var(--space-4) 14px 18px;
+  gap: var(--space-2);
+  padding: var(--space-6) var(--space-4) var(--space-6);
   border: 1px solid var(--orbit-border);
   border-top: 3px solid var(--brad-link-border);
   border-radius: 0 0 var(--radius) var(--radius);
@@ -1297,7 +1299,7 @@ a.plain[href^="http"]:not([href*="brad-devices.vercel.app"])::after {
 
 .jtl-when {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: var(--text-xs);
   letter-spacing: .06em;
   text-transform: uppercase;
   color: var(--orbit-faint);
@@ -1309,13 +1311,13 @@ a.plain[href^="http"]:not([href*="brad-devices.vercel.app"])::after {
   color: var(--orbit-text);
 }
 .jtl-what {
-  font-size: var(--text-sm);
-  line-height: 1.52;
+  font-size: var(--text-md);
+  line-height: 1.6;
   color: var(--orbit-muted);
 }
 .jtl-what strong { color: var(--brad-gold); font-weight: 600; }
 
-@media (max-width: 1024px) { .jtl-track { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 1024px) { .jtl-track { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 768px)  { .jtl-track { grid-template-columns: 1fr; } }
 
 /* ---- html.has-lenis: Lenis smooth scroll replaces native smooth anchors ---- */
@@ -1559,8 +1561,8 @@ html.has-lenis { scroll-behavior: auto !important; }
   margin: var(--space-4) 0 0; padding: 0;
   border: 0; background: none;
 }
-.essay-aside .essay-toc-h { margin-bottom: var(--space-2); }
-.essay-aside .essay-toc a { padding: 4px 0; font-size: var(--text-xs); }
+.essay-aside .essay-toc-h { margin-bottom: var(--space-3); color: var(--brad-gold); }
+.essay-aside .essay-toc a { padding: 5px 0; font-size: var(--text-sm); line-height: 1.4; }
 
 @media (max-width: 1024px) {
   .essay-layout { grid-template-columns: 1fr; }
