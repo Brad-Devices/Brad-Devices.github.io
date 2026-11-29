@@ -7,7 +7,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 750,
+   "lines": 751,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -22,12 +22,62 @@
    "group_key": "(root)"
   },
   {
+   "path": "BRADSEC_FORTRESS_PLAN.md",
+   "title": "BradSec — the fortress plan",
+   "state": "PLAN",
+   "state_class": "gen2",
+   "declared": "PLAN",
+   "lines": 258,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
+   "path": "BRADSEC_ORIGIN_2025.md",
+   "title": "BradSec — origin record, 2025",
+   "state": "",
+   "state_class": "",
+   "declared": "",
+   "lines": 53,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
+   "path": "BRADSEC_THREAT_MODEL.md",
+   "title": "BradSec — threat model and key hierarchy",
+   "state": "",
+   "state_class": "",
+   "declared": "DESIGN",
+   "lines": 133,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
+   "path": "BRADSEC_TRACK.md",
+   "title": "BradSec — the security track",
+   "state": "DESIGNED",
+   "state_class": "ref",
+   "declared": "DESIGNED",
+   "lines": 123,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
+   "path": "BRADVERIFY_TRACK.md",
+   "title": "BradVerify — the biometrics track",
+   "state": "DESIGNED",
+   "state_class": "ref",
+   "declared": "DESIGNED",
+   "lines": 152,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
    "path": "BRAD_DEVICES_COMPLETE_SPEC.md",
    "title": "BRAD DEVICES — Complete Unified Specification",
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1737,
+   "lines": 1948,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -47,7 +97,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1131,
+   "lines": 1156,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -67,7 +117,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 431,
+   "lines": 436,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -112,6 +162,16 @@
    "group_key": "(root)"
   },
   {
+   "path": "REPO_DIGEST_2026-11-27.md",
+   "title": "REPO DIGEST — 2026-11-27",
+   "state": "RECORD",
+   "state_class": "gen2",
+   "declared": "READ COMPLETE for the delta (27 Nov 2026)",
+   "lines": 938,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
    "path": "ROADMAP.md",
    "title": "Brad Devices — Product Roadmap Timeline",
    "state": "",
@@ -127,7 +187,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 226,
+   "lines": 246,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -347,7 +407,27 @@
    "state": "GEN 1",
    "state_class": "gen1",
    "declared": "shipping 2026.",
-   "lines": 476,
+   "lines": 492,
+   "group": "Products — the consumer line",
+   "group_key": "Brad Devices/"
+  },
+  {
+   "path": "Brad Devices/Vision/BRADVISION_STRATEGY.md",
+   "title": "BradVision Strategy — photography and video",
+   "state": "PROPOSAL",
+   "state_class": "gen2",
+   "declared": "PROPOSAL — for The Architect's ruling",
+   "lines": 159,
+   "group": "Products — the consumer line",
+   "group_key": "Brad Devices/"
+  },
+  {
+   "path": "Brad Devices/Vision/BRADVISION_SYSTEM_BLUEPRINT.md",
+   "title": "BradVision System Blueprint — subsystem map and interfaces",
+   "state": "DESIGNED",
+   "state_class": "ref",
+   "declared": "DESIGNED map of the current spec set",
+   "lines": 249,
    "group": "Products — the consumer line",
    "group_key": "Brad Devices/"
   },
@@ -1122,6 +1202,16 @@
    "group_key": "COMPANY/"
   },
   {
+   "path": "COMPANY/FAB_TARGETS_2026-11.md",
+   "title": "Kenyan Fabrication Targets — internal register",
+   "state": "",
+   "state_class": "",
+   "declared": "[INTERNAL] — not for publication",
+   "lines": 161,
+   "group": "Company — structure, equity, IP, policies",
+   "group_key": "COMPANY/"
+  },
+  {
    "path": "COMPANY/IP_PUBLICATION_POLICY.md",
    "title": "IP Publication Policy — Brad Devices",
    "state": "",
@@ -1167,7 +1257,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 27,
+   "lines": 28,
    "group": "Company — structure, equity, IP, policies",
    "group_key": "COMPANY/"
   },

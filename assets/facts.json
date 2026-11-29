@@ -1,17 +1,18 @@
 {
-  "book_lines": 1737,
-  "corpus_docs": 145,
-  "corpus_lines": 36726,
-  "corpus_lines_floor100": 36700,
-  "corpus_lines_with_archive": 37618,
-  "generated_utc": "2026-11-23T23:08:24Z",
+  "book_lines": 1948,
+  "book_pages": 45,
+  "corpus_docs": 154,
+  "corpus_lines": 39231,
+  "corpus_lines_floor100": 39200,
+  "corpus_lines_with_archive": 40123,
+  "generated_utc": "2026-11-29T00:32:24Z",
   "glossary_names": 119,
   "journal_posts": 23,
   "journal_posts_2025": 21,
   "measured": {
     "ctest_status": "listed",
-    "ctest_total": 27,
-    "measured_at_build": "main-ratify-relbuild"
+    "ctest_total": 29,
+    "measured_at_build": "brad-relbuild-2254722761"
   },
   "site_pages": 14,
   "toolchain_tools": 4
