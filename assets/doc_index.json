@@ -697,7 +697,7 @@
    "state": "GEN 1",
    "state_class": "gen1",
    "declared": "shipping 2026.",
-   "lines": 303,
+   "lines": 318,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -1017,7 +1017,7 @@
    "state": "",
    "state_class": "",
    "declared": "`[Gen1]` design intent for silicon; the reference software",
-   "lines": 851,
+   "lines": 852,
    "group": "Software — OS, services, drivers, the interface",
    "group_key": "Brad Software/"
   },
