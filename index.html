@@ -54,7 +54,7 @@
       },
       "areaServed": "Worldwide",
       "slogan": "Software before silicon. Receipts after that.",
-      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 1,985-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
+      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 1,990-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
       "knowsAbout": [
         "computer architecture",
         "GPU architecture",
@@ -218,7 +218,7 @@
     founded by Festus Bradley Nyadimo in Kisumu, Kenya.</strong> Its BradVector instruction-set
     architecture and BradDev Kit toolchain are open source and run today: the assembler, interpreter,
     debugger and profiler are installable, versioned, and gated by a CI test suite that fails the
-    release if it goes red. Its CPU and GPU are designed and documented in a public 1,985-line
+    release if it goes red. Its CPU and GPU are designed and documented in a public 1,990-line
     specification, but they have not been fabricated. Brad Devices ships software and designs silicon.
     It does not yet manufacture hardware.</p>
 
@@ -322,13 +322,15 @@
     <div class="grid grid-2 reveal" style="margin-top:28px;">
       <div class="card">
         <img src="assets/diagrams/gpu_core_pipeline.png" alt="BradVector Core six-stage pipeline" style="width:100%;height:auto;border-radius:6px;display:block;">
-        <h3 style="margin-top:12px;">BradVector Core — the six stages this terminal executes</h3>
-        <p>Fetch → Decode → Issue → Register read → Execute → Writeback, drawn in the same gold-dark language every spec wears.</p>
+        <h3 style="margin-top:12px;">BradVector Core — a designed path, beside software that runs</h3>
+        <p>The six-stage silicon path is <span class="badge ref">DESIGNED</span>. The terminal runs BradVector
+        bytecode in the BVRT interpreter — the same instruction set, not these stages.</p>
       </div>
       <div class="card">
         <img src="assets/diagrams/ncc_topology.png" alt="NCC cluster topology" style="width:100%;height:auto;border-radius:6px;display:block;">
         <h3 style="margin-top:12px;">NCC cluster topology — the mesh feeding HB-AIM</h3>
-        <p>The 2×4 Neural Compute Cluster grid, AI-ISA scheduler and BradFusion fabric link — from §3.2 of the book.</p>
+        <p>The 2×4 Neural Compute Cluster grid, HB-AIM and the BradFusion fabric link —
+        <span class="badge ref">DESIGNED</span>, not fabricated silicon. From §3.2 of the book.</p>
       </div>
     </div>
   </div>
@@ -383,8 +385,8 @@
 
     <div class="stat-wall reveal">
       <div class="stat"><div class="num"><span data-count="154" data-count-key="corpus_docs" data-fact="corpus_docs">154</span></div><div class="lbl">Reference spec documents</div><div class="sub">one coherent architecture</div></div>
-      <div class="stat"><div class="num"><span data-count="39200" data-count-key="corpus_lines_floor100" data-fact="corpus_lines_floor100">39200</span><span class="suffix">+</span></div><div class="lbl">Lines of technical specification</div><div class="sub">every register &amp; wire</div></div>
-      <div class="stat"><div class="num"><span data-count="1985" data-count-key="book_lines" data-fact="book_lines">1985</span></div><div class="lbl">Line unified spec compendium</div><div class="sub">THE book · 45 pages, professionally drawn</div></div>
+      <div class="stat"><div class="num"><span data-count="39300" data-count-key="corpus_lines_floor100" data-fact="corpus_lines_floor100">39300</span><span class="suffix">+</span></div><div class="lbl">Lines of technical specification</div><div class="sub">every register &amp; wire</div></div>
+      <div class="stat"><div class="num"><span data-count="1990" data-count-key="book_lines" data-fact="book_lines">1990</span></div><div class="lbl">Line unified spec compendium</div><div class="sub">THE book · 45 pages, professionally drawn</div></div>
       <div class="stat"><div class="num"><span data-count="29" data-count-key="measured.ctest_total" data-fact="measured.ctest_total">29</span><span class="suffix" data-count-key="measured.ctest_total">/29</span></div><div class="lbl">Tests passing, automatically</div><div class="sub">ctest, on every push</div></div>
     </div>
 
