@@ -182,7 +182,7 @@
       what is <em>moving</em> — derived from the repository by the build
       itself, never typed by hand. If a stream stalls, the page is required
       to say so.</p>
-      <div class="proof">rendered from <code>ac5c28d</code> at build time
+      <div class="proof">rendered from <code>610f16f</code> at build time
         &middot; <a class="plain" href="/achievements">what ships today</a>
         &middot; <a class="plain" href="/journal">where it started</a></div>
     </div>
@@ -235,19 +235,19 @@
     <article class="card now-card">
       <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
       <h2>BradSense-Renderer — spatial (M0), temporal (M1) and metrics (M2)</h2>
-      <p>Three milestones ship: the spatial core, the temporal core, and the metrics harness with golden diffs that keep the numbers honest. All public and receipted. The real-resolution corpus and M3–M4 stay open; what comes next in the pipeline stays moat.</p>
+      <p>M0 spatial, M1 temporal and M2 metrics all ship as software references with measured gates in ctest. Real-resolution work and the later milestones stay open; what comes next in the pipeline is not described here.</p>
       <div class="now-meta">last movement 2026-11-05 &middot; <a class="plain" href="/achievements">what ships today</a></div>
     </article>
     <article class="card now-card">
       <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
       <h2>The corporate folder, assessed and updated</h2>
       <p>A deep audit of every governance document: the IP registry corrected to the shipped ISA spec, an index and audit record added. Two decisions were carried to the founder — the equity plan&#x27;s calendar years (F7) and the five unbounded questions in EXCELLENCE_STRATEGY (F8) — and both are still pending.</p>
-      <div class="now-meta">last movement 2026-11-22 &middot; <a class="plain" href="https://github.com/Brad-Devices">the governance docs, on GitHub</a></div>
+      <div class="now-meta">last movement 2026-11-30 &middot; <a class="plain" href="https://github.com/Brad-Devices">the governance docs, on GitHub</a></div>
     </article>
     <article class="card now-card">
       <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
       <h2>This site — one motion stack</h2>
-      <p>One motion engine where there were two: GSAP + ScrollTrigger + Lenis replaced the retired Motion One — vendored, hash-gated, reduced-motion-safe, no-JS-readable. Every reading page loads it; the deck is deliberately self-contained.</p>
+      <p>One motion engine where there were two: GSAP + ScrollTrigger + Lenis on the eleven doors that carry reveals; the journal and essay pages load no motion engine. Vendored, hash-gated, reduced-motion-safe, no-JS-readable. The deck is deliberately self-contained.</p>
       <div class="now-meta">last movement 2026-11-27 &middot; <a class="plain" href="/">start from the front page</a></div>
     </article>
     <article class="card now-card">
@@ -261,6 +261,36 @@
       <h2>Bradium — the design system, generated</h2>
       <p>193 tokens compiled into 237 properties across two themes (dark-matter and light-matter), from one canonical source. The committed builds are verified by regenerating them in memory, so a stale build is a refusal rather than a note. The preview may only use generated tokens or declared preview-locals, and no colour literals at all.</p>
       <div class="now-meta">last movement 2026-11-16 &middot; <a class="plain" href="https://brad-devices.vercel.app/now/">the workbench</a></div>
+    </article>
+    <article class="card now-card">
+      <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
+      <h2>BradRAM register model and its spec gate</h2>
+      <p>A host-side model of the register map: five MMIO windows, 70 registers, read/write policy and four non-aliasing stack windows. A gate holds the code to the spec and fails on a changed reset value. A model, not silicon.</p>
+      <div class="now-meta">last movement 2026-11-30 &middot; <a class="plain" href="https://github.com/Brad-Devices">the model, on GitHub</a></div>
+    </article>
+    <article class="card now-card">
+      <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
+      <h2>DDS predictor model with measured hit rates</h2>
+      <p>A host model of the published predictor geometry, measured on four traces rather than quoted from a slide. A spec gate holds the table shape and API surface. No claim about fabricated memory.</p>
+      <div class="now-meta">last movement 2026-12-01 &middot; <a class="plain" href="https://github.com/Brad-Devices">the model, on GitHub</a></div>
+    </article>
+    <article class="card now-card">
+      <div class="now-badges"><span class="now-badge now-designed">DESIGNED</span></div>
+      <h2>SPMP bus specification and integration gate</h2>
+      <p>A normative internal specification for the transaction path: who may touch an address, fabric virtual channels and packet rules, with a gate that holds it to the memory and ABI docs. A specification, not hardware.</p>
+      <div class="now-meta">last movement 2026-12-01 &middot; <a class="plain" href="https://github.com/Brad-Devices">the spec, on GitHub</a></div>
+    </article>
+    <article class="card now-card">
+      <div class="now-badges"><span class="now-badge now-designed">DESIGNED</span></div>
+      <h2>BradVector core prototype — fetch path</h2>
+      <p>The quarantined prototype now has a real launch and fetch state machine and a testbench. Simulation-verified RTL, deliberately not presented as a shipped core.</p>
+      <div class="now-meta">last movement 2026-12-01 &middot; <a class="plain" href="https://github.com/Brad-Devices">the RTL, on GitHub</a></div>
+    </article>
+    <article class="card now-card">
+      <div class="now-badges"><span class="now-badge now-shipped">SHIPPED</span></div>
+      <h2>BVLibs kernels across the warp</h2>
+      <p>The elementwise kernels, dot, softmax and GEMM partition work across the 32-lane warp with an explicit scratch window. Gated by the suite; the library is public under Apache-2.0.</p>
+      <div class="now-meta">last movement 2026-11-29 &middot; <a class="plain" href="https://github.com/Brad-Devices">BVLibs, on GitHub</a></div>
     </article></div>
     </div>
   </section>
@@ -270,17 +300,17 @@
       <p>The tail of the real commit log — the work as it happened, newest
       first. The full log is the repository.</p>
       <ul class="now-log">
-      <li><code>ac5c28d</code> <span>2026-11-30</span> two diagrams: the false claim is gone, status lives in the geometry</li>
-      <li><code>f1c50ce</code> <span>2026-11-30</span> two diagrams: the claim is fixed, and the geometry carries the status</li>
-      <li><code>13b556f</code> <span>2026-11-30</span> two ISAs, one pool: an explanatory diagram with no moat disclosure</li>
-      <li><code>917a587</code> <span>2026-11-30</span> two ISAs, one pool: a diagram that shows the boundary, not a list</li>
-      <li><code>52f52bb</code> <span>2026-11-29</span> founder and press pages: counts from the old era corrected</li>
-      <li><code>d1a0cb4</code> <span>2026-11-29</span> founder and press pages: the counts were from the old era</li>
-      <li><code>a5c149a</code> <span>2026-11-29</span> merge: bit-exact f16/bf16 conversion opcodes into main</li>
-      <li><code>dfe343b</code> <span>2026-11-29</span> add bit-exact f16/bf16 conversion opcodes to BradVector</li>
+      <li><code>610f16f</code> <span>2026-12-04</span> the workbench reflects December</li>
+      <li><code>e68469d</code> <span>2026-12-04</span> the workbench reflects December, and stops claiming a motion engine on every page</li>
+      <li><code>5892827</code> <span>2026-12-01</span> bradvector_core: make the quarantined prototype elaborate and fetch</li>
+      <li><code>07d7c69</code> <span>2026-12-01</span> SPMP gets a complete spec for the transaction path</li>
+      <li><code>2dc5abb</code> <span>2026-12-01</span> Stage 0 settles what the storage model is allowed to claim</li>
+      <li><code>cab26b4</code> <span>2026-12-01</span> SPMP stops pretending prefetch and encryption work</li>
+      <li><code>2adf2f2</code> <span>2026-12-01</span> DDS gets a model that measures instead of quoting 85%</li>
+      <li><code>85c7186</code> <span>2026-12-01</span> the memory mechanisms go on the publication register</li>
       </ul>
       <div class="sfacts">
-        <div class="sfact"><span class="sfact-v">154</span><span class="sfact-k">documents in the corpus</span></div>
+        <div class="sfact"><span class="sfact-v">155</span><span class="sfact-k">documents in the corpus</span></div>
         <div class="sfact"><span class="sfact-v">23</span><span class="sfact-k">essays in the archive</span></div>
         <div class="sfact"><span class="sfact-v">4</span><span class="sfact-k">shipped toolchain tools</span></div>
       </div>

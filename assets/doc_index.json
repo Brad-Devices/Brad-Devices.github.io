@@ -117,7 +117,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 436,
+   "lines": 437,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -187,7 +187,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 264,
+   "lines": 285,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -367,7 +367,7 @@
    "state": "DESIGNED",
    "state_class": "ref",
    "declared": "DESIGNED. Hardware, pipeline and throughput figures are targets,",
-   "lines": 206,
+   "lines": 222,
    "group": "Products — the consumer line",
    "group_key": "Brad Devices/"
   },
@@ -727,7 +727,7 @@
    "state": "GEN 1",
    "state_class": "gen1",
    "declared": "shipping 2026.",
-   "lines": 234,
+   "lines": 241,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -757,7 +757,7 @@
    "state": "GEN 1",
    "state_class": "gen1",
    "declared": "shipping 2026.",
-   "lines": 242,
+   "lines": 245,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -798,6 +798,16 @@
    "state_class": "",
    "declared": "SPLIT — MVRAM findings VALID and in the spec; LPGDDR CLOSED, not pursued",
    "lines": 202,
+   "group": "Silicon — CPU, GPU, NPU, memory, platform",
+   "group_key": "Brad Silicon/"
+  },
+  {
+   "path": "Brad Silicon/Memory/SPMP_BUS_SPEC.md",
+   "title": "SPMP Bus — the Super Power Memory Pool transaction path",
+   "state": "DESIGNED",
+   "state_class": "ref",
+   "declared": "`DESIGNED` for the hardware path",
+   "lines": 410,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },
@@ -887,7 +897,7 @@
    "state": "PROPOSAL",
    "state_class": "gen2",
    "declared": "PROPOSED",
-   "lines": 197,
+   "lines": 205,
    "group": "Software — OS, services, drivers, the interface",
    "group_key": "Brad Software/"
   },
@@ -1247,7 +1257,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 324,
+   "lines": 348,
    "group": "Company — structure, equity, IP, policies",
    "group_key": "COMPANY/"
   },
@@ -1417,7 +1427,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 71,
+   "lines": 76,
    "group": "Source and toolchain",
    "group_key": "src/"
   },
