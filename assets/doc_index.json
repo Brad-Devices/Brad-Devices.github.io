@@ -97,7 +97,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1156,
+   "lines": 1170,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -484,10 +484,10 @@
   {
    "path": "Brad Silicon/BradISA/BRADISA_V2_ENCODING_PROPOSAL.md",
    "title": "BradISA V2 — Encoding Growth Proposal",
-   "state": "PROPOSAL",
+   "state": "RECORD",
    "state_class": "gen2",
-   "declared": "PROPOSAL",
-   "lines": 309,
+   "declared": "DECISION RECORD — the encoding and register-file decisions below are APPLIED. V2's 6-bit opcode, 32 registers, 50 assigned slots and 14 reserved slots ship in `rtl/verilog/bradisa_defines.v`, `include/brad/bradisa.h`, `tools/bradasm` and both HDL cores",
+   "lines": 322,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },

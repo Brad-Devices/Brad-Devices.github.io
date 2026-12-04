@@ -101,7 +101,6 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
 }
 
 ::selection { background: var(--brad-gold); color: var(--orbit-black); }
@@ -164,7 +163,7 @@ h4 { font-size: var(--text-md); font-weight: 700; line-height: 1.35; }
 .nav-brand { flex: 0 0 auto; display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: .05em; color: var(--orbit-text) !important; }
 .nav-brand > img { height: 30px; width: 30px; }
 .nav-wordmark { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1; }
-.nav-brand .wm { height: 20px; width: 142px; display: block; content: url("../assets/brad-devices-wordmark/svg/brad-devices-wordmark-white.svg"); }
+.nav-brand .wm { height: 20px; width: 142px; display: block; }
 .nav-brand .brand-by { margin-top: 3px; font-size: var(--text-2xs); font-weight: 600; letter-spacing: .12em; color: var(--orbit-text); opacity: .55; display: flex; align-items: baseline; gap: var(--space-1); white-space: nowrap; }
 .nav-brand .brand-by .bv { height: 10px; width: auto; flex-shrink: 0; display: inline-block; vertical-align: baseline; }
 .nav-links { display: flex; gap: 18px; align-items: center; min-width: 0; }
@@ -527,6 +526,17 @@ html.js-motion .reveal.visible { opacity: 1; transform: none; }
   .section { padding: var(--space-16) 0; }
   .hero { padding: 120px 0 70px; }
   .page-hero { padding: 140px 0 50px; }
+  /* The header is one row: brand + theme toggle + Menu/Close. At 320px the
+     142px wordmark, a 30px icon and two controls overflowed the container,
+     so the button was cut off. Make the row fit instead of masking it with
+     overflow-x: hidden — the label is a control, not decoration. */
+  .nav-inner { gap: var(--space-2); padding: 0 var(--space-4); }
+  .nav-brand { gap: var(--space-2); min-width: 0; }
+  .nav-brand > img { width: 24px; height: 24px; }
+  .nav-brand .wm { width: 108px; height: auto; }
+  .nav-brand .brand-by { display: none; }
+  .nav-toggle, .theme-toggle { flex-shrink: 0; }
+  .nav-toggle { padding: 10px; white-space: nowrap; }
 }
 
 /* ============================================================
@@ -769,15 +779,24 @@ body::before {
   outline: 2px solid var(--brad-gold);
   outline-offset: 2px; border-radius: 4px;
 }
-[data-theme="light"] .nav-brand > img { content: url("../assets/brad-devices-logos/svg/brad-devices-icon-black.svg"); }
-[data-theme="light"] .nav-brand .wm { content: url("../assets/brad-devices-wordmark/svg/brad-devices-wordmark-black.svg"); }
-[data-theme="light"] .nav-brand .brand-by .bv { content: url("../assets/brad-verse-wordmark/svg/brad-verse-wordmark-flat-light.svg"); }
-/* The hero ships the white lockup and nothing swapped it — on Mist that is a
-   white wordmark on white canvas, the exact defect The Architect spotted.
-   The hero wordmark follows the brand on both themes. */
-[data-theme="light"] .hero-inner > img { content: url("../assets/brad-devices-wordmark/svg/brad-devices-wordmark-black.svg"); }
-
-[data-theme="light"] .brand-line img { content: url("../assets/brad-devices-wordmark/svg/brad-devices-wordmark-black.svg"); }
+/* Brand ink ships as two files per mark. Both variants are in the markup and
+   data-theme decides which one is visible. No CSS `content` carrying a `url()`
+   here: that replaces an <img>'s own content (hiding its alt in some
+   engines) and makes an asset path a CSS detail instead of markup. The hero
+   and footer inline `display` declarations were removed so this can decide. */
+.nav-brand .theme-ink-light,
+.nav-brand .brand-by .theme-ink-light,
+.hero-inner .theme-ink-light,
+.brand-line .theme-ink-light { display: none; }
+:root[data-theme="light"] .nav-brand .theme-ink-dark,
+:root[data-theme="light"] .nav-brand .brand-by .theme-ink-dark,
+:root[data-theme="light"] .hero-inner .theme-ink-dark,
+:root[data-theme="light"] .brand-line .theme-ink-dark { display: none; }
+:root[data-theme="light"] .nav-brand .theme-ink-light,
+:root[data-theme="light"] .hero-inner .theme-ink-light,
+:root[data-theme="light"] .brand-line .theme-ink-light { display: block; }
+/* The "By BradVerse" mark is inline, not a block. */
+:root[data-theme="light"] .nav-brand .brand-by .theme-ink-light { display: inline-block; }
 
 /* ==========================================================================
    OUTBOUND LINKS — bubbles

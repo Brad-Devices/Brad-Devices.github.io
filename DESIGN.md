@@ -270,8 +270,8 @@ family, measured. Both ship on every door, or the door is broken.
    Architect's phone caught first.
 5. **Every image that carries brand ink swaps** — nav icon, nav wordmark, the
    "By BradVerse" mark, the **hero lockup**, the footer wordmark, the deck. The
-   hero swap was the one missing rule that shipped a white-on-white wordmark;
-   `content: url(...)` in the light block is where that lives.
+   hero white-on-white bug is gone: both files ship in the markup and
+   `[data-theme="light"]` flips visibility, never a hardcoded `content: url(...)`.
 
 Theme parity is a **gate, not a pass** — the wordmark bug was found by a phone,
 not by the build. §11.9 owes the screenshot matrix that would have caught it.
