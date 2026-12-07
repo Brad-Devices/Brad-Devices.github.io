@@ -6,7 +6,7 @@
 <meta name="google-site-verification" content="P2axB0S18_f20T_ykvaIMlD3jegTPd6tuXpIwRgGPQw">
 
 <title>Brad Devices — specification documents & the book</title>
-<meta name="description" content="The open Brad Devices specification: a 1,990-line unified compendium plus 155 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
+<meta name="description" content="The open Brad Devices specification: a 369-line public specification plus 156 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
 <meta name="theme-color" content="#0E1117">
 <link rel="icon" type="image/png" href="../assets/brad-devices-logos/svg/brad-devices-icon-white.svg">
 <link rel="stylesheet" href="../css/style.css">
@@ -32,7 +32,7 @@
       "@id": "#webpage",
       "name": "Spec Docs",
       "url": "https://brad-devices.vercel.app/docs",
-      "description": "The open Brad Devices specification: a 1,990-line unified compendium plus 155 documents covering the entire ecosystem.",
+      "description": "The open Brad Devices specification: a 369-line public specification plus 156 documents covering the entire ecosystem.",
       "isPartOf": {
         "@id": "#website"
       },
@@ -46,7 +46,7 @@
     {
       "@type": "TechArticle",
       "name": "BRAD DEVICES — Complete Unified Specification",
-      "headline": "The complete unified specification — 1,990 lines, 45 pages, merged from 155 documents.",
+      "headline": "The complete unified specification — 369 lines, 11 pages, merged from 156 documents.",
       "description": "Every part of the Brad Devices ecosystem in one document: CPU, GPU, NPU, memory, OS, software and the BradSense-Render software reference.",
       "author": {
         "@id": "#festus"
@@ -68,7 +68,7 @@
     {
       "@type": "CollectionPage",
       "name": "Brad Devices reference documentation",
-      "description": "155 documents plus the unified spec book."
+      "description": "156 documents plus the unified spec book."
     },
     {
       "@type": "BreadcrumbList",
@@ -123,7 +123,7 @@
       },
       "areaServed": "Worldwide",
       "slogan": "Software before silicon. Receipts after that.",
-      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 1,990-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
+      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 369-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
       "knowsAbout": [
         "computer architecture",
         "GPU architecture",
@@ -192,12 +192,12 @@
 <link rel="canonical" href="https://brad-devices.vercel.app/docs">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Brad Devices — specification documents | The book and its eleven parts">
-<meta property="og:description" content="The open Brad Devices specification: a 1,990-line unified compendium plus 155 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
+<meta property="og:description" content="The open Brad Devices specification: a 369-line public specification plus 156 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
 <meta property="og:image" content="https://brad-devices.vercel.app/assets/og.png">
 <meta property="og:url" content="https://brad-devices.vercel.app/docs">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The open Brad Devices specification — 1,990 lines, 155 documents">
-<meta name="twitter:description" content="The open Brad Devices specification: a 1,990-line unified compendium plus 155 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
+<meta name="twitter:title" content="The open Brad Devices specification — 369 lines, 156 documents">
+<meta name="twitter:description" content="The open Brad Devices specification: a 369-line public specification plus 156 documents covering the entire ecosystem — silicon, GPU, memory, OS and software — plus the BradSense-Render software reference with its measured receipts.">
 <meta name="twitter:image" content="https://brad-devices.vercel.app/assets/og.png">
 <link rel="apple-touch-icon" href="../assets/brad-devices-logos/png/brad-devices-icon-transparent-white-fill-1024px.png">
 <script>try{var t=localStorage.getItem("bdTheme");if(t==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
@@ -235,9 +235,9 @@
 <section class="page-hero">
   <div class="container">
     <span class="kicker">Read the architecture</span>
-    <h1>One book. Eleven parts.<br>Every register accounted for.</h1>
-    <p class="sub">The definitive reference is the <span class="mono">BRAD_DEVICES_COMPLETE_SPEC.md</span>
-    compendium — 1,990 lines across the whole ecosystem, written and kept current by me. It consolidates 155 documents and opens today — it is the paper trail everything on this site points to.</p>
+    <h1>One public book. Six parts.<br>Every claim carries a tag.</h1>
+    <p class="sub">The public reference is the <span class="mono">BRAD_DEVICES_COMPLETE_SPEC.md</span>
+    public volume — 369 lines of claims, interfaces and receipts across the whole ecosystem. Internal maps, mechanism prose and undecided work live in the private volume.</p>
   </div>
 </section>
 
@@ -246,11 +246,11 @@
     <div class="receipt reveal">
       <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10 3.8 6.5 3.8 4 4.5v14c2.5-.7 6-.7 8 1 2-1.7 5.5-1.7 8-1v-14C17.5 3.8 14 3.8 12 5.5z"/><path d="M12 5.5v14"/></svg></div>
       <div>
-        <h2><span class="mono">BRAD_DEVICES_COMPLETE_SPEC.md</span> — the unified specification <span class="badge ship">ON DISK</span></h2>
-        <p>The one book. Parts 0–10 + appendices: ecosystem blueprint, CPU, GPU, NPU, memory &amp; storage, OS,
-        compute/software, console &amp; products, company, roadmap — with honest Gen 1 / Gen 2 / Vision tagging
-        and a source-of-truth directory tree.</p>
-        <div class="proof">1,990 lines · refreshed Nov 2026 · <a href="/assets/BRAD_DEVICES_COMPLETE_SPEC.pdf">download the 45-page branded book ↓</a></div>
+        <h2><span class="mono">BRAD_DEVICES_COMPLETE_SPEC.md</span> — the public specification <span class="badge ship">ON DISK</span></h2>
+        <p>The public volume: product architecture, what ships, generations, competitive position, naming
+        and a credibility map — with honest Gen 1 / Gen 2 / Vision tagging on every claim. The internal
+        volume holds the document map, mechanism descriptions and open decisions.</p>
+        <div class="proof">369 lines · refreshed Dec 2026 · <a href="/assets/BRAD_DEVICES_COMPLETE_SPEC.pdf">download the 11-page public book ↓</a></div>
       </div>
     </div>
   </div>
@@ -355,7 +355,7 @@
 <section class="section section-alt" id="docs" data-tag="PART 02 · ELEVEN PARTS">
   <div class="container">
     <span class="eyebrow">The chapters</span>
-    <h2>155 documents, one coherent plan.</h2>
+    <h2>156 documents, one coherent plan.</h2>
     <p class="lede">Every subsystem has a deep-dive. A selection:</p>
     <div class="grid grid-2 reveal">
       <div class="receipt"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l4 4-4 4"/><path d="M11 16h8"/></svg></div><div><h3><span class="mono">BradVector ISA</span> <span class="badge live">SOLID</span></h3><p>The BradVector instruction set — the ISA every Torox GPU shares.</p><div class="proof">Public · github.com/Brad-Devices/BradVector</div></div></div>
@@ -383,10 +383,10 @@
   <div class="doc-index-bar">
     <label class="doc-index-label" for="doc-index-q">Filter the tree</label>
     <input class="doc-index-q" id="doc-index-q" type="search" placeholder="path, title, or state" autocomplete="off" aria-describedby="doc-index-count">
-    <span class="doc-index-count" id="doc-index-count"><span id="doc-index-shown">155</span> of <span data-fact="corpus_docs">155</span> documents</span>
+    <span class="doc-index-count" id="doc-index-count"><span id="doc-index-shown">156</span> of <span data-fact="corpus_docs">156</span> documents</span>
   </div>
   <p class="doc-index-note">Every document in the build tree, with the state <em>it</em> declares — quoted, not graded. A document that declares no state is marked as such; the index does not assign one. Paths are receipts that a file exists there: the documents are not published by being listed, and the shipped PDFs are linked above.</p>
-  <h3 class="doc-index-group" data-group="(root)">The book and the ledgers <span class="doc-index-gcount">22</span></h3>
+  <h3 class="doc-index-group" data-group="(root)">The book and the ledgers <span class="doc-index-gcount">23</span></h3>
   <div class="table-wrap">
   <table class="doc-index-table">
     <thead><tr><th scope="col">Document</th><th scope="col">Path</th><th scope="col">Declared state</th><th scope="col" class="num">Lines</th></tr></thead>
@@ -395,7 +395,7 @@
         <td class="doc-index-title">read me before you touch anything</td>
         <td class="mono doc-index-path">AGENTS.md</td>
         <td class="doc-index-state"><span class="doc-index-none" title="this document declares no state">—</span></td>
-        <td class="num">751</td>
+        <td class="num">755</td>
       </tr>
       <tr data-path="architecture.md" data-state="">
         <td class="doc-index-title">Brad Devices Ecosystem — Architecture Diagrams</td>
@@ -434,10 +434,16 @@
         <td class="num">152</td>
       </tr>
       <tr data-path="brad_devices_complete_spec.md" data-state="">
-        <td class="doc-index-title">BRAD DEVICES — Complete Unified Specification</td>
+        <td class="doc-index-title">BRAD DEVICES — Public Specification</td>
         <td class="mono doc-index-path">BRAD_DEVICES_COMPLETE_SPEC.md</td>
         <td class="doc-index-state"><span class="doc-index-none" title="this document declares no state">—</span></td>
-        <td class="num">1990</td>
+        <td class="num">369</td>
+      </tr>
+      <tr data-path="brad_devices_internal_spec.md" data-state="">
+        <td class="doc-index-title">BRAD DEVICES — Complete Unified Specification</td>
+        <td class="mono doc-index-path">BRAD_DEVICES_INTERNAL_SPEC.md</td>
+        <td class="doc-index-state"><span class="doc-index-none" title="this document declares no state">—</span></td>
+        <td class="num">2024</td>
       </tr>
       <tr data-path="brad_vs_apple.md" data-state="">
         <td class="doc-index-title">Brad Devices Ecosystem vs Apple Ecosystem</td>
@@ -449,7 +455,7 @@
         <td class="doc-index-title">the journey, written in first person, every line a receipt</td>
         <td class="mono doc-index-path">HISTORY.md</td>
         <td class="doc-index-state"><span class="doc-index-none" title="this document declares no state">—</span></td>
-        <td class="num">1182</td>
+        <td class="num">1215</td>
       </tr>
       <tr data-path="layout_benchmark.md" data-state="">
         <td class="doc-index-title">Layout benchmark — 21 November 2026</td>
@@ -1077,7 +1083,7 @@
         <td class="doc-index-title">Brad Devices — Company Divisions</td>
         <td class="mono doc-index-path">COMPANY/DIVISIONS.md</td>
         <td class="doc-index-state"><span class="doc-index-none" title="this document declares no state">—</span></td>
-        <td class="num">26</td>
+        <td class="num">29</td>
       </tr>
       <tr data-path="company/equity_plan.md" data-state="">
         <td class="doc-index-title">Brad Devices — Equity Plan (Founder-First)</td>
@@ -1401,7 +1407,7 @@
         <td class="doc-index-title">SITE DESIGN — the Brad Devices site&#x27;s own design guideline</td>
         <td class="mono doc-index-path">site/DESIGN.md</td>
         <td class="doc-index-state"><span class="badge gen2">POLICY</span> <span class="doc-index-declared">POLICY — adopted 2026-11-17</span></td>
-        <td class="num">492</td>
+        <td class="num">494</td>
       </tr>
       <tr data-path="site/vendor/manifest.md" data-state="">
         <td class="doc-index-title">Vendored third-party assets</td>

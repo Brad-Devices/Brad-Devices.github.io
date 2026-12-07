@@ -145,12 +145,14 @@ maturity, no second hue family, no colour picker.
 
 ## 3. Type — normative
 
-Two families, two jobs, no third.
+Three families, three jobs. The display face is self-hosted — the site ships
+on a USB deck, so no font comes from a CDN.
 
 | Voice | Family | Carries |
 |---|---|---|
 | Machine | `--font-mono` (ui-monospace stack) | Kickers, tags, receipts, paths, code, counts, terminal |
-| Editorial | `--font-sans` (system stack) | Headlines, prose, navigation, buttons |
+| Display | `--font-display` (Space Grotesk, OFL, 300–700) | h1–h4 headlines at 700 only; no faux-bold synthesis |
+| Editorial | `--font-sans` (system stack) | Prose, navigation, buttons, body copy |
 
 The mono voice is the brand's honesty tell: if a thing is a **receipt** — a
 path, a count, a state, a command — it is set in mono, uppercase for labels,

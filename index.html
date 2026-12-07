@@ -53,7 +53,7 @@
       },
       "areaServed": "Worldwide",
       "slogan": "Software before silicon. Receipts after that.",
-      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 1,990-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
+      "description": "Brad Devices is a computer company in Kisumu, Kenya, founded by Festus Bradley Nyadimo. It ships software; its silicon is designed, not fabricated. Its BradVector instruction-set architecture and BradDev Kit toolchain are open source, publicly released and run today: the assembler, interpreter, debugger, profiler and reference test suite are installable, versioned and CI-verified. The BradSense-Render spatial core ships as a software reference and is measured by a gated harness; the temporal core and the remaining milestones are queued. The BradISA CPU and the Torox GPU family are designed and specified in a 369-line public specification but have not been fabricated. The company ships software and designs silicon; it does not yet manufacture hardware.",
       "knowsAbout": [
         "computer architecture",
         "GPU architecture",
@@ -215,30 +215,108 @@
 <section class="hero" id="hero-home">
   <div class="container hero-inner" id="hero-inner">
     <span class="kicker"><span class="k-reg">0x01</span><span class="k-com"> // SHIPPED_TOOLCHAIN · SOFTWARE_BEFORE_SILICON · GEN_1</span></span>
-    <img class="theme-ink-dark" src="assets/brad-devices-wordmark/svg/brad-devices-wordmark-white.svg" alt="BRAD DEVICES" width="420" height="96" style="max-width:min(78vw,420px);height:auto;margin:26px auto 10px;font-weight:inherit" data-receipt="THE WORDMARK · real SVG on a dark hero · ships in PNG 512→4096 / JPG / SVG — open any intro page, meet the brand at full sharpness">
-    <img class="theme-ink-light" src="assets/brad-devices-wordmark/svg/brad-devices-wordmark-black.svg" alt="BRAD DEVICES" width="420" height="96" style="max-width:min(78vw,420px);height:auto;margin:26px auto 10px;font-weight:inherit" data-receipt="THE WORDMARK · real SVG on a dark hero · ships in PNG 512→4096 / JPG / SVG — open any intro page, meet the brand at full sharpness">
-    <p class="entity-def" id="what-is-brad-devices"><strong>Brad Devices is a computer company
-    founded by Festus Bradley Nyadimo in Kisumu, Kenya.</strong> Its BradVector instruction-set
-    architecture and BradDev Kit toolchain are open source and run today: the assembler, interpreter,
-    debugger and profiler are installable, versioned, and gated by a CI test suite that fails the
-    release if it goes red. Its CPU and GPU are designed and documented in a public 1,990-line
-    specification, but they have not been fabricated. Brad Devices ships software and designs silicon.
-    It does not yet manufacture hardware.</p>
-
     <h1>I'm 15. I just designed<br>an <span class="kinetic">entire computer empire.</span><br>From Africa.</h1>
-    <p class="sub">Governments and giants spend billions on one chip.<br>
-    <strong>I</strong> designed the whole stack — the chips, the GPUs, the memory,
-    the operating system, the software — as <strong>one connected plan.</strong> And instead of waiting,
-    I shipped the software first.</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="#proof">See what actually runs today</a>
-      <a class="btn btn-ghost" href="/founder">Read my story</a>
+    <div class="isa-trace" aria-hidden="true">
+      <svg viewBox="0 0 1000 132" preserveAspectRatio="xMidYMid meet" focusable="false">
+        <line class="isa-rail" x1="30" y1="66" x2="970" y2="66"/>
+        <g class="isa-stages">
+          <rect class="isa-stage" x="40" y="40" width="140" height="52" rx="2"/>
+          <rect class="isa-stage" x="235" y="40" width="140" height="52" rx="2"/>
+          <rect class="isa-stage" x="430" y="40" width="140" height="52" rx="2"/>
+          <rect class="isa-stage" x="625" y="40" width="140" height="52" rx="2"/>
+          <rect class="isa-stage" x="820" y="40" width="140" height="52" rx="2"/>
+          <text class="isa-stage-label" x="110" y="71" text-anchor="middle">IF</text>
+          <text class="isa-stage-label" x="305" y="71" text-anchor="middle">ID</text>
+          <text class="isa-stage-label" x="500" y="71" text-anchor="middle">EX</text>
+          <text class="isa-stage-label" x="695" y="71" text-anchor="middle">MEM</text>
+          <text class="isa-stage-label" x="890" y="71" text-anchor="middle">WB</text>
+        </g>
+        <g class="isa-tokens">
+          <g class="isa-token t1"><rect x="0" y="24" width="76" height="28" rx="2"/><text x="38" y="43" text-anchor="middle">IADD</text></g>
+          <g class="isa-token t2"><rect x="0" y="24" width="76" height="28" rx="2"/><text x="38" y="43" text-anchor="middle">LOAD</text></g>
+          <g class="isa-token t3"><rect x="0" y="24" width="76" height="28" rx="2"/><text x="38" y="43" text-anchor="middle">IMUL</text></g>
+          <g class="isa-token t4"><rect x="0" y="24" width="76" height="28" rx="2"/><text x="38" y="43" text-anchor="middle">STORE</text></g>
+        </g>
+      </svg>
     </div>
-    <div class="hero-stats">
-      <div class="hero-stat"><div class="n">15</div><div class="l">YEARS OLD</div></div>
-      <div class="hero-stat"><div class="n" data-fact="corpus_docs">155</div><div class="l">REFERENCE SPEC DOCS</div></div>
-      <div class="hero-stat"><div class="n">1</div><div class="l">COHERENT ECOSYSTEM</div></div>
-      <div class="hero-stat"><div class="n">0</div><div class="l">TALK. ONLY SHIPS.</div></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <img class="theme-ink-dark" src="assets/brad-devices-wordmark/svg/brad-devices-wordmark-white.svg" alt="BRAD DEVICES" width="420" height="96" style="max-width:min(78vw,300px);height:auto;margin:0 0 18px;font-weight:inherit" data-receipt="THE WORDMARK · real SVG on a dark hero · ships in PNG 512→4096 / JPG / SVG — open any intro page, meet the brand at full sharpness">
+        <img class="theme-ink-light" src="assets/brad-devices-wordmark/svg/brad-devices-wordmark-black.svg" alt="BRAD DEVICES" width="420" height="96" style="max-width:min(78vw,300px);height:auto;margin:0 0 18px;font-weight:inherit" data-receipt="THE WORDMARK · real SVG on a dark hero · ships in PNG 512→4096 / JPG / SVG — open any intro page, meet the brand at full sharpness">
+        <p class="sub">Governments and giants spend billions on one chip.<br>
+        <strong>I</strong> designed the whole stack — the chips, the GPUs, the memory,
+        the operating system, the software — as <strong>one connected plan.</strong> And instead of waiting,
+        I shipped the software first.</p>
+        <div class="hero-actions">
+        <a class="btn btn-gold" href="#proof">See what actually runs today</a>
+        <a class="btn btn-ghost" href="/founder">Read my story</a>
+        </div>
+        <div class="hero-stats">
+        <div class="hero-stat"><div class="n">15</div><div class="l">YEARS OLD</div></div>
+        <div class="hero-stat"><div class="n" data-fact="corpus_docs">156</div><div class="l">REFERENCE SPEC DOCS</div></div>
+        <div class="hero-stat"><div class="n">1</div><div class="l">COHERENT ECOSYSTEM</div></div>
+        <div class="hero-stat"><div class="n">0</div><div class="l">TALK. ONLY SHIPS.</div></div>
+        </div>
+      </div>
+      <div class="hero-visual" id="proof">
+        <div class="term-rig">
+        <div class="term-frame top" aria-hidden="true">
+        <span class="tc">┌</span><span class="trule"></span><span class="ttag">brad@braddevices:~$ bvrt --live</span><span class="trule"></span><span class="tc">┐</span>
+        </div>
+        <div class="terminal" id="terminal-host" role="img" aria-label="Live execution of the real bradc assembler and BVRT interpreter — compiled to WebAssembly and run in your browser">
+        <!-- Suite size is generated from a real ctest run, not typed.
+        See tools/measure.py. -->
+        <span id="ctest-count" data-fact="measured.ctest_total" hidden>29</span></div>
+        <div class="term-frame bottom" aria-hidden="true">
+        <span class="tc">└</span><span class="trule"></span><span class="ttag end">· SESSION 001 · LIVE · 0 ERRORS</span><span class="trule"></span><span class="tc">┘</span>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== THE PROOF — THE LIBRARY LAYER ===================== -->
+<section class="section section-alt proof-band" id="proof-detail" data-tag="PART 01 · SHIPPED">
+  <div class="proof-band-inner">
+    <div class="proof-copy">
+      <span class="eyebrow">Real. Run. Now.</span>
+      <h2>This is not a pitch. This is a terminal.</h2>
+      <p class="lede">On top of the ISA runs <strong>BVLibs</strong> — the reference math and
+      neural primitives (<code>BVML</code>: saxpy, dot, <strong>gemm</strong>; <code>BVN</code>:
+      relu, affine, softmax, gelu, silu). The same C sources that build in CI are compiled
+      into this page: <code>lib.check()</code> drives the real <code>bvml.c</code>/<code>bvn.c</code>
+      through the in-browser BVRT, then runs live ops on real vectors. No emulation, no mock.</p>
+    </div>
+    <div class="term-rig reveal">
+    <div class="term-frame top" aria-hidden="true">
+    <span class="tc">┌</span><span class="trule"></span><span class="ttag">brad@braddevices:~$ braddev lib test</span><span class="trule"></span><span class="tc">┐</span>
+    </div>
+    <div class="terminal" id="lib-host" role="img" aria-label="Live BVML/BVN self-check running the real reference library sources in WebAssembly"></div>
+    <div class="term-frame bottom" aria-hidden="true">
+    <span class="tc">└</span><span class="trule"></span><span class="ttag end">· SESSION 002 · BVLIBS · 0 ERRORS</span><span class="trule"></span><span class="tc">┘</span>
+    </div>
+    </div>
+  </div>
+  <div class="container">
+    <div style="text-align:center; margin-top:26px;">
+    <span class="badge live">LIVE</span>
+    <span class="badge ship">IN THE REPO</span>
+    <span class="badge ref">SILICON = DESIGNED</span>
+    </div>
+    <div class="grid grid-2 reveal" style="margin-top:28px;">
+    <div class="card">
+    <img src="assets/diagrams/gpu_core_pipeline.png" alt="BradVector Core six-stage pipeline" style="width:100%;height:auto;border-radius:6px;display:block;">
+    <h3 style="margin-top:12px;">BradVector Core — a designed path, beside software that runs</h3>
+    <p>The six-stage silicon path is <span class="badge ref">DESIGNED</span>. The terminal runs BradVector
+    bytecode in the BVRT interpreter — the same instruction set, not these stages.</p>
+    </div>
+    <div class="card">
+    <img src="assets/diagrams/ncc_topology.png" alt="NCC cluster topology" style="width:100%;height:auto;border-radius:6px;display:block;">
+    <h3 style="margin-top:12px;">NCC cluster topology — the mesh feeding HB-AIM</h3>
+    <p>The 2×4 Neural Compute Cluster grid, HB-AIM and the BradFusion fabric link —
+    <span class="badge ref">DESIGNED</span>, not fabricated silicon. From §3.2 of the book.</p>
+    </div>
     </div>
   </div>
 </section>
@@ -250,6 +328,13 @@
       <div class="txt reveal">
         <span class="eyebrow">In plain English</span>
         <h2>What is Brad Devices?</h2>
+        <p class="entity-def" id="what-is-brad-devices"><strong>Brad Devices is a computer company
+        founded by Festus Bradley Nyadimo in Kisumu, Kenya.</strong> Its BradVector instruction-set
+        architecture and BradDev Kit toolchain are open source and run today: the assembler, interpreter,
+        debugger and profiler are installable, versioned, and gated by a CI test suite that fails the
+        release if it goes red. Its CPU and GPU are designed and documented in a public
+        369-line specification, but they have not been fabricated. Brad Devices ships software and designs silicon.
+        It does not yet manufacture hardware.</p>
         <p>Normally, a tech giant spends years and billions on <em>one</em> processor — Apple builds the chip,
         Samsung builds the screen, Microsoft builds the software, and none of it talks properly.</p>
         <p>Brad Devices turns that around: <strong>I designed the whole thing myself.</strong> Every chip,
@@ -268,72 +353,6 @@
         So I lead with what is air-tight and real today: a <strong>shipped, running software
         platform</strong> that executes that architecture. Silicon is a design promise. The toolchain is a
         fact. Scroll down and watch it run.
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== THE PROOF — LIVE TERMINAL ===================== -->
-<section class="section section-alt" id="proof" data-tag="PART 01 · SHIPPED">
-  <div class="container">
-    <span class="eyebrow">Real. Run. Now.</span>
-    <h2>This is not a pitch. This is a terminal.</h2>
-    <p class="lede">Below is the shipped toolchain running <strong>live, in this tab</strong>: the same
-    <code>bradc.c</code> assembler and <code>bvrt.c</code> interpreter that run in CI, compiled to WebAssembly
-    and executing right now. bradc assembles <code>saxpy</code>, BVRT runs all 32 lanes and verifies the math,
-    and bradgdb steps to a breakpoint — no emulation, no mock.</p>
-
-    <div class="term-rig reveal">
-      <div class="term-frame top" aria-hidden="true">
-        <span class="tc">┌</span><span class="trule"></span><span class="ttag">brad@braddevices:~$ bvrt --live</span><span class="trule"></span><span class="tc">┐</span>
-      </div>
-      <div class="terminal" id="terminal-host" role="img" aria-label="Live execution of the real bradc assembler and BVRT interpreter — compiled to WebAssembly and run in your browser">
-        <!-- Suite size is generated from a real ctest run, not typed.
-             See tools/measure.py. -->
-        <span id="ctest-count" data-fact="measured.ctest_total" hidden>29</span></div>
-      <div class="term-frame bottom" aria-hidden="true">
-        <span class="tc">└</span><span class="trule"></span><span class="ttag end">· SESSION 001 · LIVE · 0 ERRORS</span><span class="trule"></span><span class="tc">┘</span>
-      </div>
-    </div>
-
-    <div style="text-align:center; margin-top:26px;">
-      <span class="badge live">LIVE</span>
-      <span class="badge ship">IN THE REPO</span>
-      <span class="badge ref">SILICON = DESIGNED</span>
-    </div>
-
-    <div class="reveal" style="margin-top:34px;">
-      <span class="badge ship">BVLIBS</span>
-      <span class="eyebrow" style="display:inline-block; margin:0 0 0 10px;">The library layer is in this tab too</span>
-      <p class="lede" style="margin-top:8px;">On top of the ISA runs <strong>BVLibs</strong> — the reference math and neural
-      primitives (<code>BVML</code>: saxpy, dot, <strong>gemm</strong>; <code>BVN</code>: relu, affine, softmax, gelu, silu). The same
-      C sources that build against the shipped runtime are compiled
-      into this page: <code>lib.check()</code> drives the real <code>bvml.c</code>/<code>bvn.c</code> through the in-browser BVRT,
-      then runs live ops on real vectors.</p>
-    </div>
-
-    <div class="term-rig reveal" style="margin-top:14px;">
-      <div class="term-frame top" aria-hidden="true">
-        <span class="tc">┌</span><span class="trule"></span><span class="ttag">brad@braddevices:~$ braddev lib test</span><span class="trule"></span><span class="tc">┐</span>
-      </div>
-      <div class="terminal" id="lib-host" role="img" aria-label="Live BVML/BVN self-check running the real reference library sources in WebAssembly"></div>
-      <div class="term-frame bottom" aria-hidden="true">
-        <span class="tc">└</span><span class="trule"></span><span class="ttag end">· SESSION 002 · BVLIBS · 0 ERRORS</span><span class="trule"></span><span class="tc">┘</span>
-      </div>
-    </div>
-
-    <div class="grid grid-2 reveal" style="margin-top:28px;">
-      <div class="card">
-        <img src="assets/diagrams/gpu_core_pipeline.png" alt="BradVector Core six-stage pipeline" style="width:100%;height:auto;border-radius:6px;display:block;">
-        <h3 style="margin-top:12px;">BradVector Core — a designed path, beside software that runs</h3>
-        <p>The six-stage silicon path is <span class="badge ref">DESIGNED</span>. The terminal runs BradVector
-        bytecode in the BVRT interpreter — the same instruction set, not these stages.</p>
-      </div>
-      <div class="card">
-        <img src="assets/diagrams/ncc_topology.png" alt="NCC cluster topology" style="width:100%;height:auto;border-radius:6px;display:block;">
-        <h3 style="margin-top:12px;">NCC cluster topology — the mesh feeding HB-AIM</h3>
-        <p>The 2×4 Neural Compute Cluster grid, HB-AIM and the BradFusion fabric link —
-        <span class="badge ref">DESIGNED</span>, not fabricated silicon. From §3.2 of the book.</p>
       </div>
     </div>
   </div>
@@ -387,9 +406,9 @@
     kept on disk, filed, and cross-referenced.</p>
 
     <div class="stat-wall reveal">
-      <div class="stat"><div class="num"><span data-count="155" data-count-key="corpus_docs" data-fact="corpus_docs">155</span></div><div class="lbl">Reference spec documents</div><div class="sub">one coherent architecture</div></div>
-      <div class="stat"><div class="num"><span data-count="39800" data-count-key="corpus_lines_floor100" data-fact="corpus_lines_floor100">39800</span><span class="suffix">+</span></div><div class="lbl">Lines of technical specification</div><div class="sub">every register &amp; wire</div></div>
-      <div class="stat"><div class="num"><span data-count="1990" data-count-key="book_lines" data-fact="book_lines">1990</span></div><div class="lbl">Line unified spec compendium</div><div class="sub">THE book · 45 pages, professionally drawn</div></div>
+      <div class="stat"><div class="num"><span data-count="156" data-count-key="corpus_docs" data-fact="corpus_docs">156</span></div><div class="lbl">Reference spec documents</div><div class="sub">one coherent architecture</div></div>
+      <div class="stat"><div class="num"><span data-count="40300" data-count-key="corpus_lines_floor100" data-fact="corpus_lines_floor100">40300</span><span class="suffix">+</span></div><div class="lbl">Lines of technical specification</div><div class="sub">every register &amp; wire</div></div>
+      <div class="stat"><div class="num"><span data-count="369" data-count-key="book_lines" data-fact="book_lines">369</span></div><div class="lbl">Line unified spec compendium</div><div class="sub">THE book · 11 pages, professionally drawn</div></div>
       <div class="stat"><div class="num"><span data-count="29" data-count-key="measured.ctest_total" data-fact="measured.ctest_total">29</span><span class="suffix" data-count-key="measured.ctest_total">/29</span></div><div class="lbl">Tests passing, automatically</div><div class="sub">ctest, on every push</div></div>
     </div>
 

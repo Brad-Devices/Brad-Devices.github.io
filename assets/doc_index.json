@@ -7,7 +7,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 751,
+   "lines": 755,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -73,11 +73,21 @@
   },
   {
    "path": "BRAD_DEVICES_COMPLETE_SPEC.md",
+   "title": "BRAD DEVICES — Public Specification",
+   "state": "",
+   "state_class": "",
+   "declared": "",
+   "lines": 369,
+   "group": "The book and the ledgers",
+   "group_key": "(root)"
+  },
+  {
+   "path": "BRAD_DEVICES_INTERNAL_SPEC.md",
    "title": "BRAD DEVICES — Complete Unified Specification",
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1990,
+   "lines": 2024,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -97,7 +107,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1182,
+   "lines": 1215,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -1177,7 +1187,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 26,
+   "lines": 29,
    "group": "Company — structure, equity, IP, policies",
    "group_key": "COMPANY/"
   },
@@ -1407,7 +1417,7 @@
    "state": "POLICY",
    "state_class": "gen2",
    "declared": "POLICY — adopted 2026-11-17",
-   "lines": 492,
+   "lines": 494,
    "group": "Site",
    "group_key": "site/"
   },
