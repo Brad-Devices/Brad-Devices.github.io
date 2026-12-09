@@ -432,6 +432,15 @@ strip target survives, the generator warns rather than shipping it.
    light counterparts exist.
 7. **BradOS brand kit** — boot splash, window chrome, installer art, built from
    the same tokens before the first product surface ships.
+8. ~~**Deck art direction**~~ **Done, 8 Dec 2026.** `/deck` was twelve mostly-text
+   slides: one gold accent doing the work of every status, a system face where
+   the licensed display face existed, and hand-typed folios that rotted. It is
+   now a fourteen-slide schematic — the real wordmark, local Space Grotesk, a
+   64px drawing grid with registration ticks, inline two-ISA and memory-layer
+   diagrams, status-coloured claim tags from the generated palette, a computed
+   folio, and an index overlay. Still self-contained, still theme-parity, still
+   one `bdTheme` key. No new colours were invented; the deck's SHIPPED and
+   DESIGNED chips resolve from the same status set as `/now` (§2.5).
 
 ---
 
@@ -464,8 +473,10 @@ All of them run in `tools/build_site.sh` and `tools/run_gates.sh`.
    owed: raise the primitive, or restrict it to non-text.
 2. **Mist tertiary measures 4.18:1** on Platinum Mist — the same class of debt
    on the light side.
-3. **The deck's `--line` measures 1.82:1** on Orbit Black. It is a decorative
-   hairline between slides, but it is also the only separator the deck has.
+3. **The deck's `--line` measures 1.82:1** on Orbit Black. Since the 8 Dec 2026
+   rewrite it is decorative only: the 64px grid, registration ticks and rules
+   carry no information, and claims are separated by status tags, ruled bands
+   and type. The debt is measured and still owed, not hidden.
 4. **129 off-grid spacing values** (§4) remain after the type ladder landed.
    They are 1–4px from the nearest step, so they are a visual pass, not a
    correctness bug — and they are why this document does not claim the 8pt
