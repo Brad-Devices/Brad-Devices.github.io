@@ -422,3 +422,20 @@ function bradAsciiBanner(pre, name) {
     });
   };
 })();
+
+/* One service worker for 37 doors. The cache version is the generated facts
+   stamp, so a content change busts it without a hand-typed number anywhere. */
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  if (location.protocol !== 'https:' && location.hostname !== 'localhost' &&
+      location.hostname !== '127.0.0.1') return;
+  function register(v) {
+    navigator.serviceWorker.register('/sw.js?v=' + encodeURIComponent(v),
+      { scope: '/' }).catch(function () {});
+  }
+  if (!window.fetch) { register('fallback'); return; }
+  fetch('/assets/facts.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (f) { register(f && f.generated_utc ? f.generated_utc : 'fallback'); })
+    .catch(function () { register('fallback'); });
+})();

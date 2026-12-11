@@ -562,7 +562,7 @@
     <h2>Written down, cross-checked, public. <span class="tag shipped">SHIPPED</span></h2>
     <div class="stats">
       <div class="stat"><span class="n"><span data-fact="corpus_docs">156</span></span><span class="l">Reference documents</span></div>
-      <div class="stat"><span class="n"><span data-fact="corpus_lines|comma">40,373</span></span><span class="l">Lines of specification</span></div>
+      <div class="stat"><span class="n"><span data-fact="corpus_lines|comma">40,383</span></span><span class="l">Lines of specification</span></div>
       <div class="stat"><span class="n"><span data-fact="book_lines|comma">369</span></span><span class="l">Unified book · <span data-fact="book_pages">11</span> pages</span></div>
       <div class="stat"><span class="n"><span data-fact="glossary_names">119</span></span><span class="l">Names defined</span></div>
     </div>
@@ -802,6 +802,21 @@
     syncChrome();
     return;
   }
+  // Same worker as the doors, but only when actually served: file:// cannot
+  // register one, and a single-file deck has no need of it.
+  if ('serviceWorker' in navigator && window.fetch &&
+      (location.protocol === 'https:' || location.hostname === 'localhost' ||
+       location.hostname === '127.0.0.1')) {
+    fetch('../assets/facts.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (f) {
+        var v = f && f.generated_utc ? f.generated_utc : 'fallback';
+        return navigator.serviceWorker.register('../sw.js?v=' + encodeURIComponent(v),
+          { scope: '../' });
+      })
+      .catch(function () {});
+  }
+
   syncChrome();
   var h = parseInt((location.hash || '').replace('#', ''), 10);
   show(isNaN(h) ? 0 : h - 1);
