@@ -107,7 +107,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1268,
+   "lines": 1277,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -197,7 +197,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 285,
+   "lines": 326,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -478,6 +478,16 @@
    "state_class": "",
    "declared": "VSTATUS.VE, POWER, etc.",
    "lines": 109,
+   "group": "Silicon — CPU, GPU, NPU, memory, platform",
+   "group_key": "Brad Silicon/"
+  },
+  {
+   "path": "Brad Silicon/BradISA/BRADISA_SPEC_EXPANSION_OUTLINE.md",
+   "title": "BradISA — Specification Expansion Outline",
+   "state": "DESIGNED",
+   "state_class": "ref",
+   "declared": "DESIGNED — draft for The Architect's approval",
+   "lines": 188,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },

@@ -59,6 +59,21 @@ function remember(key, response) {
   caches.open(CACHE).then(function (c) { c.put(key, copy); });
 }
 
+/* A stalled connection is not a failed one: fetch() waits forever, and the
+   page looks like it timed out even though a cached copy exists. Bound it. */
+function fetchBounded(req, ms) {
+  if (typeof AbortController === 'undefined') return fetch(req);
+  var controller = new AbortController();
+  var timer = setTimeout(function () { controller.abort(); }, ms);
+  return fetch(req, { signal: controller.signal }).then(function (res) {
+    clearTimeout(timer);
+    return res;
+  }, function (err) {
+    clearTimeout(timer);
+    throw err;
+  });
+}
+
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
     return c.addAll(SHELL);
@@ -80,7 +95,7 @@ self.addEventListener('fetch', function (e) {
   var key = keyOf(req.url);
 
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(function (res) {
+    e.respondWith(fetchBounded(req, 4000).then(function (res) {
       remember(key, res);
       return res;
     }).catch(function () {

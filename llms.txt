@@ -66,14 +66,14 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
 
 - [The public Brad Devices spec (11 pages)](https://brad-devices.vercel.app/assets/BRAD_DEVICES_COMPLETE_SPEC.pdf): the public claim-and-receipt reference — product contracts, shipped toolchain receipts, readiness tags and naming.
 - [BradGfx architecture (11 pages)](https://brad-devices.vercel.app/assets/specs/bradgfx_arch.pdf): the GPU architecture — the six-stage BradVector pipeline and render path drawn as stage diagrams.
-- [BradISA (15 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_spec.pdf): the ISA — real bit-field figures for RRR / RI / BR / JMP.
+- [BradISA (22 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_spec.pdf): the ISA — real bit-field figures for RRR / RI / BR / JMP.
 - [BradISA v2 vector extension (16 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_v2_ext.pdf): 16-bit compressed layout + 256-bit VSET lanes.
 - [BradXon platform (17 pages)](https://brad-devices.vercel.app/assets/specs/bradxon_platform.pdf): Gen 1 platform — address-layout bands, MMIO, the ANF fabric governor and compute partitions.
 - [Brad Devices product portfolio (16 pages)](https://brad-devices.vercel.app/assets/specs/product_portfolio.pdf): the full product line — brand-hierarchy tree + software portfolio.
 - [Competitive analysis (10 pages)](https://brad-devices.vercel.app/assets/specs/competitive_analysis.pdf): whitespace vs the giants — the software-moat line is shipped.
 - [BradVector Core vs Intel (8 pages)](https://brad-devices.vercel.app/assets/specs/bradcore_vs_intel.pdf): core-by-core vs the incumbent — benchmark tables, honest rows.
 
-## Key documents in the 156-document design tree
+## Key documents in the 157-document design tree
 
 - The whole tree, as data: https://brad-devices.vercel.app/assets/doc_index.json —
   every live document with its path, its length in lines, and the state the
@@ -94,7 +94,7 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
 - [Products](https://brad-devices.vercel.app/products): every device tagged SHIPPED / DESIGNED / VISION.
 - [Ecosystem](https://brad-devices.vercel.app/ecosystem): silicon, GPU, memory, OS, products and toolchain as one machine in six parts.
 - [Founder](https://brad-devices.vercel.app/founder): Festus Bradley Nyadimo and the working-toolchain argument.
-- [Spec docs](https://brad-devices.vercel.app/docs): the book, the branded spec set, and the 156-document tree.
+- [Spec docs](https://brad-devices.vercel.app/docs): the book, the branded spec set, and the 157-document tree.
 - [Achievements](https://brad-devices.vercel.app/achievements): what actually ships, unattended in CI.
 - [Glossary](https://brad-devices.vercel.app/glossary): the name map — one receipt line per name, including the micro-words (P/E core, NPU, ISA, SRAM, DRAM, GPU, SoC, fabric, die, stack).
 - [Pitch deck](https://brad-devices.vercel.app/deck): fourteen slides, self-contained, prints to PDF; every claim tagged SHIPPED / DESIGNED / VISION.
