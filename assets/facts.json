@@ -5,7 +5,7 @@
   "corpus_lines": 40383,
   "corpus_lines_floor100": 40300,
   "corpus_lines_with_archive": 41275,
-  "generated_utc": "2026-12-11T01:22:58Z",
+  "generated_utc": "2026-12-16T00:36:10Z",
   "glossary_names": 119,
   "journal_posts": 23,
   "journal_posts_2025": 21,
@@ -14,6 +14,6 @@
     "ctest_total": 29,
     "measured_at_build": "brad-relbuild-2254722761"
   },
-  "site_pages": 14,
+  "site_pages": 13,
   "toolchain_tools": 4
 }

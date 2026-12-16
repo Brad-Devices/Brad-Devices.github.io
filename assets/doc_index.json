@@ -7,7 +7,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 755,
+   "lines": 764,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -107,7 +107,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1244,
+   "lines": 1268,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -1267,7 +1267,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 348,
+   "lines": 339,
    "group": "Company — structure, equity, IP, policies",
    "group_key": "COMPANY/"
   },
@@ -1417,7 +1417,7 @@
    "state": "POLICY",
    "state_class": "gen2",
    "declared": "POLICY — adopted 2026-11-17",
-   "lines": 494,
+   "lines": 505,
    "group": "Site",
    "group_key": "site/"
   },
