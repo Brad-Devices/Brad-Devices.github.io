@@ -98,7 +98,8 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
 - [Achievements](https://brad-devices.vercel.app/achievements): what actually ships, unattended in CI.
 - [Glossary](https://brad-devices.vercel.app/glossary): the name map — one receipt line per name, including the micro-words (P/E core, NPU, ISA, SRAM, DRAM, GPU, SoC, fabric, die, stack).
 - [Pitch deck](https://brad-devices.vercel.app/deck): fourteen slides, self-contained, prints to PDF; every claim tagged SHIPPED / DESIGNED / VISION.
-- [Privacy](https://brad-devices.vercel.app/privacy): this site collects nothing through forms; no accounts, cookies, analytics or list service.
+- [Contact &amp; reports](https://brad-devices.vercel.app/contact): email the founder or the company, open a quick public GitHub issue, or send an anonymous report without an account.
+- [Privacy](https://brad-devices.vercel.app/privacy): no accounts, cookies or analytics; optional anonymous reports are stored privately for triage, with no list service.
 
 ## How to verify
 

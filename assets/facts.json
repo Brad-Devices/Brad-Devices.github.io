@@ -2,10 +2,10 @@
   "book_lines": 369,
   "book_pages": 11,
   "corpus_docs": 157,
-  "corpus_lines": 40632,
+  "corpus_lines": 40636,
   "corpus_lines_floor100": 40600,
-  "corpus_lines_with_archive": 41524,
-  "generated_utc": "2026-12-16T04:15:15Z",
+  "corpus_lines_with_archive": 41528,
+  "generated_utc": "2026-12-17T21:51:54Z",
   "glossary_names": 119,
   "journal_posts": 23,
   "journal_posts_2025": 21,
@@ -14,6 +14,6 @@
     "ctest_total": 29,
     "measured_at_build": "brad-relbuild-2254722761"
   },
-  "site_pages": 13,
+  "site_pages": 14,
   "toolchain_tools": 4
 }
