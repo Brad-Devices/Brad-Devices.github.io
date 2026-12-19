@@ -107,7 +107,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 1286,
+   "lines": 1318,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -197,7 +197,7 @@
    "state": "",
    "state_class": "",
    "declared": "",
-   "lines": 337,
+   "lines": 331,
    "group": "The book and the ledgers",
    "group_key": "(root)"
   },
@@ -487,7 +487,7 @@
    "state": "DESIGNED",
    "state_class": "ref",
    "declared": "DESIGNED — draft for The Architect's approval",
-   "lines": 188,
+   "lines": 196,
    "group": "Silicon — CPU, GPU, NPU, memory, platform",
    "group_key": "Brad Silicon/"
   },

@@ -66,7 +66,7 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
 
 - [The public Brad Devices spec (11 pages)](https://brad-devices.vercel.app/assets/BRAD_DEVICES_COMPLETE_SPEC.pdf): the public claim-and-receipt reference — product contracts, shipped toolchain receipts, readiness tags and naming.
 - [BradGfx architecture (11 pages)](https://brad-devices.vercel.app/assets/specs/bradgfx_arch.pdf): the GPU architecture — the six-stage BradVector pipeline and render path drawn as stage diagrams.
-- [BradISA (22 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_spec.pdf): the ISA — real bit-field figures for RRR / RI / BR / JMP.
+- [BradISA (35 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_spec.pdf): the ISA — real bit-field figures for RRR / RI / BR / JMP.
 - [BradISA v2 vector extension (16 pages)](https://brad-devices.vercel.app/assets/specs/bradisa_v2_ext.pdf): 16-bit compressed layout + 256-bit VSET lanes.
 - [BradXon platform (17 pages)](https://brad-devices.vercel.app/assets/specs/bradxon_platform.pdf): Gen 1 platform — address-layout bands, MMIO, the ANF fabric governor and compute partitions.
 - [Brad Devices product portfolio (16 pages)](https://brad-devices.vercel.app/assets/specs/product_portfolio.pdf): the full product line — brand-hierarchy tree + software portfolio.
