@@ -1,6 +1,6 @@
 # Brad Devices
 
-> The entire computer stack — silicon, GPU, memory, OS, software — designed as one spec by Festus Bradley Nyadimo (By BradVerse), a 15-year-old building from Africa. Software ships before silicon: every SHIPPED part below is a real file tree that runs today and is verified unattended in CI.
+> The entire computer stack — silicon, GPU, memory, OS, software — designed as one spec by Festus Bradley Nyadimo (By BradVerse), a 16-year-old building from Africa. Software ships before silicon: every SHIPPED part below is a real file tree that runs today and is verified unattended in CI.
 
 ## What this site actually is
 
