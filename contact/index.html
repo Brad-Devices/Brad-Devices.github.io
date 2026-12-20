@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -255,13 +255,13 @@
           </div>
           <div class="form-field">
             <label for="company-topic">Topic</label>
-            <select id="company-topic" name="topic">
+            <span class="select-wrap"><select id="company-topic" name="topic">
               <option>General</option>
               <option>Testing</option>
               <option>Press</option>
               <option>Partnerships</option>
               <option>Something else</option>
-            </select>
+            </select></span>
           </div>
           <div class="form-field">
             <label for="company-subject">Subject</label>
@@ -290,21 +290,21 @@
         <div class="contact-grid">
           <div class="form-field">
             <label for="anon-category">Type</label>
-            <select id="anon-category" name="category" required>
+            <span class="select-wrap"><select id="anon-category" name="category" required>
               <option value="bug">Bug</option>
               <option value="thought">Thought</option>
               <option value="suggestion">Suggestion</option>
               <option value="site">Site problem</option>
               <option value="toolchain">Toolchain problem</option>
-            </select>
+            </select></span>
           </div>
           <div class="form-field">
             <label for="anon-severity">Severity</label>
-            <select id="anon-severity" name="severity" required>
+            <span class="select-wrap"><select id="anon-severity" name="severity" required>
               <option value="low">Does not block me</option>
               <option value="medium">Blocks part of my work</option>
               <option value="high">Blocks me completely</option>
-            </select>
+            </select></span>
           </div>
         </div>
         <div class="form-field">
