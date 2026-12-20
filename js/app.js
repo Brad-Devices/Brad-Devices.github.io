@@ -430,7 +430,7 @@ function bradAsciiBanner(pre, name) {
   if (location.protocol !== 'https:' && location.hostname !== 'localhost' &&
       location.hostname !== '127.0.0.1') return;
   function register(v) {
-    navigator.serviceWorker.register('/sw.js?v=' + encodeURIComponent(v),
+    navigator.serviceWorker.register('/sw.js?v=' + encodeURIComponent(v) + '-b2',
       { scope: '/' }).catch(function () {});
   }
   if (!window.fetch) { register('fallback'); return; }
@@ -438,4 +438,33 @@ function bradAsciiBanner(pre, name) {
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (f) { register(f && f.generated_utc ? f.generated_utc : 'fallback'); })
     .catch(function () { register('fallback'); });
+})();
+
+/* Sixteenth birthday banner — live 20 to 25 December 2026 only, dismissible,
+   removed by this date gate afterwards. Delete this block and the
+   .birthday-banner rules in style.css once the window has passed. */
+(function () {
+  var now = new Date();
+  var start = new Date(2026, 11, 20);
+  var end = new Date(2026, 11, 26);
+  if (now < start || now >= end) return;
+  try { if (localStorage.getItem('bdBirthday2026')) return; } catch (e) {}
+  var bar = document.createElement('div');
+  bar.className = 'birthday-banner';
+  bar.setAttribute('role', 'note');
+  bar.innerHTML =
+    '<div class="container bb-inner">' +
+    '<span class="bb-mark">20.12</span>' +
+    '<p><strong>Sixteen today.</strong> From fourteen in Kisumu to receipts in public. ' +
+    '<a href="/founder">The road from fourteen →</a></p>' +
+    '<button type="button" class="bb-close" aria-label="Dismiss birthday banner">✕</button>' +
+    '</div>';
+  document.body.appendChild(bar);
+  document.body.style.paddingTop = bar.offsetHeight + 'px';
+  var close = bar.querySelector('.bb-close');
+  if (close) close.addEventListener('click', function () {
+    document.body.style.paddingTop = '';
+    bar.remove();
+    try { localStorage.setItem('bdBirthday2026', 'dismissed'); } catch (e) {}
+  });
 })();
