@@ -247,6 +247,7 @@ function bradAsciiBanner(pre, name) {
       (function tick() {
         if (j <= text.length) {
           node.textContent = text.slice(0, j);
+          if (pre) pre.scrollTop = pre.scrollHeight;
           j++;
           setTimeout(tick, speed);
         } else {
@@ -357,7 +358,11 @@ function bradAsciiBanner(pre, name) {
       }
       var j = 0;
       (function tick() {
-        if (j <= text.length) { node.textContent = text.slice(0, j); j++; setTimeout(tick, speed); }
+        if (j <= text.length) {
+          node.textContent = text.slice(0, j);
+          if (pre) pre.scrollTop = pre.scrollHeight;
+          j++; setTimeout(tick, speed);
+        }
         else if (done) done();
       })();
       return node;

@@ -443,10 +443,21 @@ h4 { font-family: var(--font-display); font-size: var(--text-md); font-weight: 7
   text-align: left;
   font-family: var(--font-mono);
 }
+/* Fixed height, internal scroll: typed output grows inside the box, never
+   the page. The height is reserved before wasm loads, so there is no blank
+   first second and no layout shift while the session types. */
 .term-body {
   padding: 18px 20px; font-size: var(--text-sm); line-height: 1.75;
-  color: var(--orbit-muted); min-height: 250px; overflow-x: auto;
+  color: var(--orbit-muted); height: 430px;
+  overflow-x: auto; overflow-y: auto;
   white-space: pre; tab-size: 2;
+}
+.term-status {
+  padding: 18px 20px; font-family: var(--font-mono);
+  font-size: var(--text-sm); color: var(--brad-gold-dim);
+}
+@media (max-width: 640px) {
+  .term-body { height: 380px; }
 }
 .term-body .c-live { display: flex; gap: 9px; }
 .term-body .prompt { color: var(--brad-gold); }
@@ -590,7 +601,8 @@ blockquote.brad-quote cite { display: block; margin-top: 18px; font-style: norma
 
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--orbit-border); padding: 60px 0 40px; color: var(--orbit-faint); font-size: var(--text-sm); }
-.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 40px; margin-bottom: 44px; }
+.footer-grid > * { min-width: 0; }
 /* Footer column labels are labels, not document sections. They sat at h5 under
    an h2, which told every screen reader that three sections were missing. */
 .footer .footer-h { color: var(--orbit-text); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 14px; font-family: var(--font-mono); }
@@ -599,6 +611,7 @@ blockquote.brad-quote cite { display: block; margin-top: 18px; font-style: norma
 .footer a:hover { color: var(--brad-gold); }
 .footer .brand-line { font-weight: 800; letter-spacing: .06em; color: var(--orbit-text); margin-bottom: var(--space-2); }
 .footer .mono { font-size: var(--text-xs); }
+.footer .mono, .footer a { overflow-wrap: anywhere; }
 .footer-bottom { border-top: 1px solid var(--orbit-border); padding-top: var(--space-6); display: flex; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
 
 /* ---------- Reveal on scroll ----------
@@ -633,7 +646,7 @@ html.js-motion .reveal.visible { opacity: 1; transform: none; }
   .hero-actions, .hero-stats { justify-content: center; }
   .hero-copy .sub { text-align: center; }
   .hero-copy .wm { margin-left: auto; margin-right: auto; }
-  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-links {
     position: absolute; top: 66px; left: 0; right: 0;
     flex-direction: column; gap: 0;
