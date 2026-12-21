@@ -27,7 +27,7 @@
   --brad-gold-dim: #9A7E23;
   --brad-gold-light: #E4D093;
   --brad-link: #C9A227;
-  --brad-link-border: #6A7385;
+  --brad-link-border: #7E8797;
   --brad-link-hover: #E4D093;
   --danger: #FF7B72;
   --era-bradtech: #6C5A1F;
@@ -43,7 +43,7 @@
   --orbit-black-3: #171C26;
   --orbit-border: #232A36;
   --orbit-border-hi: #33405A;
-  --orbit-faint: #6A7385;
+  --orbit-faint: #7E8797;
   --orbit-muted: #A7AFBD;
   --orbit-text: #E9ECF1;
   --ref: #C9A227;
@@ -52,7 +52,7 @@
   --status-queued: #A7AFBD;
   --status-shipped: #3DDC97;
   --status-stalled: #FF7B72;
-  --vision: #6A7385;
+  --vision: #7E8797;
 /* END site-palette-dark */
   --radius: 10px;
   --radius-sm: 6px;
@@ -729,7 +729,7 @@ html.js-motion .reveal.visible { opacity: 1; transform: none; }
   --orbit-black-3: #EDF0F4;
   --orbit-border: #C3CBD5;
   --orbit-border-hi: #5A6C7E;
-  --orbit-faint: #5E6875;
+  --orbit-faint: #56606D;
   --orbit-muted: #3A4552;
   --orbit-text: #131B28;
   --ref: #6C5A1F;
@@ -738,7 +738,7 @@ html.js-motion .reveal.visible { opacity: 1; transform: none; }
   --status-queued: #3A4552;
   --status-shipped: #0F5C35;
   --status-stalled: #B42318;
-  --vision: #5E6875;
+  --vision: #56606D;
 /* END site-palette-light */
 }
 

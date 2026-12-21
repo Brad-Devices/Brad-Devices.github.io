@@ -76,11 +76,11 @@ Light Matter** theme through its semantic tokens.
 | `--orbit-border-hi` (strong) | `#33405A` | Mist Strong `#5A6C7E` |
 | `--orbit-text` (ink) | `#E9ECF1` | Mist Ink `#131B28` |
 | `--orbit-muted` (secondary) | `#A7AFBD` | Mist Muted Ink `#3A4552` |
-| `--orbit-faint` (tertiary) | `#6A7385` | Mist Tertiary `#5E6875` |
+| `--orbit-faint` (tertiary) | `#7E8797` | Mist Tertiary `#56606D` |
 | `--brad-gold` (accent) | gold.500 `#C9A227` | gold.300 `#6C5A1F` |
 | `--brad-gold-light` | gold.700 `#E4D093` | gold.400 `#9A7E23` (fills only) |
 | `--brad-gold-dim` | gold.400 `#9A7E23` | gold.200 `#3D351B` |
-| `--brad-link-border` | orbit.faint `#6A7385` | border.strong `#5A6C7E` |
+| `--brad-link-border` | orbit.faint `#7E8797` | border.strong `#5A6C7E` |
 
 Everything else — `--gen1`, `--live`, `--vision`, `--ref`, `--danger`, the
 `--status-*` set, the `--era-*` ramp — is in the same generated block. Read the
@@ -468,11 +468,15 @@ All of them run in `tools/build_site.sh` and `tools/run_gates.sh`.
 
 ## 11. Known debt — measured, not hidden
 
-1. **`--orbit-faint` measures 3.96:1** on Orbit Black. It is used for tertiary
-   meta, not body copy, but 3.96 is under the 4.5 floor for any text. Decision
-   owed: raise the primitive, or restrict it to non-text.
-2. **Mist tertiary measures 4.18:1** on Platinum Mist — the same class of debt
-   on the light side.
+1. **`--orbit-faint` measures 5.22:1** on Orbit Black — resolved 21 Dec 2026.
+   `brand.color.orbit.faint` was raised `#6A7385` → `#7E8797` at the primitive
+   (surface `#12161F` 5.00:1, elevated `#171C26` 4.71:1), regenerated through
+   the token pipeline. It stays distinct from `--orbit-muted` (`#A7AFBD`,
+   8.56:1 on canvas), so the tertiary step survives.
+2. **Mist tertiary measures 4.72:1** on Platinum Mist — resolved the same way.
+   `color.primitive.ink.tertiary` was darkened `#5E6875` → `#56606D` at the
+   primitive (Mist Surface `#E6EAF0` 5.29:1), keeping it distinct from Mist
+   Muted Ink (`#3A4552`, 7.21:1 on canvas).
 3. **The deck's `--line` measures 1.82:1** on Orbit Black. Since the 8 Dec 2026
    rewrite it is decorative only: the 64px grid, registration ticks and rules
    carry no information, and claims are separated by status tags, ruled bands
