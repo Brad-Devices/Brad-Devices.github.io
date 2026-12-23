@@ -31,11 +31,11 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
   the platform's own preview (text and image fetched, never retyped, no engagement counts):
   https://brad-devices.vercel.app/journal
 - Selected writing by the founder — 23 essays, published on Medium and readable in
-  full on this site. The most recent is "The Receipts, One Year Later" (2026-10-07): an account of the
-  build with every figure linked to its receipt —
-  https://medium.com/@bradleynyadimo/the-receipts-one-year-later-7fb289051805
+  full on this site. The most recent is "The First Pixels of BradOS" (2026-11-17), the second of the two
+  post-silence essays written after there was a test suite to check against —
+  https://medium.com/@bradleynyadimo/the-first-pixels-of-brados-5cf5d5a237ef
 - The shipped reference toolchain — assembler, interpreter, debugger, profiler, one-binary dev CLI, host API, and browser wasm build.
-  Released as v0.1.0 (Apache-2.0) with prebuilt binaries for linux-x86_64, linux-aarch64 and macos-arm64, each with a sha256: https://github.com/Brad-Devices/BradVector/releases/tag/v0.1.0 The release job refuses to publish unless ctest is green (24 tests in the tree today — the live count is site/assets/facts.json).
+  Released as v0.1.0 (Apache-2.0) with prebuilt binaries for linux-x86_64, linux-aarch64 and macos-arm64, each with a sha256: https://github.com/Brad-Devices/BradVector/releases/tag/v0.1.0 The release job refuses to publish unless ctest is green (the live internal-suite count is site/assets/facts.json).
 - BradDev Kit, TIFA AI toolchain, and BMS cloud services — all stdlib-only, all runnable today.
 - ANF — BradXon's Adaptive Neural Fabric: compute partitions (MIG-class), a reconfigurable dataflow NPU (CGRA-class), and a fabric governor that steers clock/power/bandwidth. It adapts budget, not silicon — DESIGNED Gen 1; the literal unit-morph stays VISION.
 
@@ -104,7 +104,7 @@ Nothing is dressed up beyond its tag: no invented benchmarks, no pretend silicon
 ## How to verify
 
 - Read the public book: the 11-page PDF or the 369-line volume everything points to.
-- Watch it run: the toolchain executes in CI on every push — ctest 29/29 green, the braddev self-test with 0 traps on saxpy and fib, round-trip bytecode tests, and the in-browser wasm build of the platform API.
+- Watch it run: the toolchain executes in CI on every push — ctest 31/31 green in the internal reference suite (the public repos carry 20 distinct targets between them), the braddev self-test with 0 traps on saxpy and fib, round-trip bytecode tests, and the in-browser wasm build of the platform API.
 - Contact: brad.devices.official@gmail.com
 - GitHub: https://github.com/Brad-Devices
 - X: https://x.com/BradDevices

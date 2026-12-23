@@ -403,7 +403,7 @@ function bradAsciiBanner(pre, name) {
         { cmd: "bradgdb saxpy.bvbc -b 4",
           out: function () { return window.BradWasm.call("brad_wasm_gdb").out; } },
         { cmd: "ctest --test-dir build",
-          out: "100% tests passed, 29 tests out of 29\nBradVector platform · green" }
+          out: "100% tests passed, 31 tests out of 31\nBradVector platform · green" }
       ];
       var i = 0;
       var finalLine =
